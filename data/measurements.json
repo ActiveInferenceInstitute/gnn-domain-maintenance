@@ -1,0 +1,5678 @@
+{
+  "derived": {
+    "rank": 14,
+    "tests": 3
+  },
+  "evidence": {
+    "analysis.json": {
+      "baseline": {
+        "absolute_survival_gap_by_day": {
+          "1": 0.010416666,
+          "14": 0.074652777,
+          "3": 0.006944444,
+          "30": 0.019781246,
+          "7": 0.086805555
+        },
+        "grid_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ],
+        "held_out": {
+          "censored": 24,
+          "events": 168,
+          "km_survival": {
+            "1": 0.989583333,
+            "14": 0.505208333,
+            "3": 0.927083333,
+            "30": 0.203511218,
+            "7": 0.833333333
+          },
+          "observations": 192,
+          "repositories": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "mean_absolute_survival_gap": 0.039720138,
+        "train": {
+          "censored": 39,
+          "events": 249,
+          "km_survival": {
+            "1": 0.979166667,
+            "14": 0.430555556,
+            "3": 0.920138889,
+            "30": 0.183729972,
+            "7": 0.746527778
+          },
+          "observations": 288,
+          "repositories": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      },
+      "gate_checks": {
+        "all_prs_accounted_per_policy_repo": true,
+        "censored_observations_present": true,
+        "held_out_censored": 24,
+        "held_out_events": 168,
+        "held_out_repositories": 4,
+        "km_replay_deterministic": true,
+        "pilot_gate_satisfied": true,
+        "policy_streams_shared": true,
+        "repository_split_disjoint": true,
+        "train_censored": 39,
+        "train_events": 249,
+        "train_repositories": 6
+      },
+      "pairwise": {
+        "expertise_minus_fifo": {
+          "censored": {
+            "by_repo": {
+              "6": -7,
+              "7": -9,
+              "8": -2,
+              "9": -6
+            },
+            "mean_difference_left_minus_right": -6.0
+          },
+          "long_waits": {
+            "by_repo": {
+              "6": -26,
+              "7": -2,
+              "8": -22,
+              "9": -20
+            },
+            "mean_difference_left_minus_right": -17.5
+          },
+          "mean_time_to_response": {
+            "by_repo": {
+              "6": -7.12398374,
+              "7": -2.450320513,
+              "8": -6.125,
+              "9": -5.443452381
+            },
+            "mean_difference_left_minus_right": -5.285689159
+          },
+          "responded": {
+            "by_repo": {
+              "6": 7,
+              "7": 9,
+              "8": 2,
+              "9": 6
+            },
+            "mean_difference_left_minus_right": 6.0
+          },
+          "reviewer_load_hhi": {
+            "by_repo": {
+              "6": 0.000421893,
+              "7": 0.006846852,
+              "8": -0.000549713,
+              "9": 0.001169218
+            },
+            "mean_difference_left_minus_right": 0.001972062
+          },
+          "rework_mismatch_fraction": {
+            "by_repo": {
+              "6": -0.711382113,
+              "7": -0.525641025,
+              "8": -0.464673913,
+              "9": -0.616071429
+            },
+            "mean_difference_left_minus_right": -0.57944212
+          }
+        },
+        "expertise_minus_spt": {
+          "censored": {
+            "by_repo": {
+              "6": -3,
+              "7": -7,
+              "8": -1,
+              "9": -5
+            },
+            "mean_difference_left_minus_right": -4.0
+          },
+          "long_waits": {
+            "by_repo": {
+              "6": -13,
+              "7": 8,
+              "8": -4,
+              "9": -2
+            },
+            "mean_difference_left_minus_right": -2.75
+          },
+          "mean_time_to_response": {
+            "by_repo": {
+              "6": -3.816666667,
+              "7": 0.103150406,
+              "8": -2.082446809,
+              "9": -2.457848837
+            },
+            "mean_difference_left_minus_right": -2.063452977
+          },
+          "responded": {
+            "by_repo": {
+              "6": 3,
+              "7": 7,
+              "8": 1,
+              "9": 5
+            },
+            "mean_difference_left_minus_right": 4.0
+          },
+          "reviewer_load_hhi": {
+            "by_repo": {
+              "6": -0.000489969,
+              "7": 0.008459023,
+              "8": -0.000376851,
+              "9": 0.000248821
+            },
+            "mean_difference_left_minus_right": 0.001960256
+          },
+          "rework_mismatch_fraction": {
+            "by_repo": {
+              "6": -0.566666666,
+              "7": -0.589430894,
+              "8": -0.386968085,
+              "9": -0.621608527
+            },
+            "mean_difference_left_minus_right": -0.541168543
+          }
+        },
+        "spt_minus_fifo": {
+          "censored": {
+            "by_repo": {
+              "6": -4,
+              "7": -2,
+              "8": -1,
+              "9": -1
+            },
+            "mean_difference_left_minus_right": -2.0
+          },
+          "long_waits": {
+            "by_repo": {
+              "6": -13,
+              "7": -10,
+              "8": -18,
+              "9": -18
+            },
+            "mean_difference_left_minus_right": -14.75
+          },
+          "mean_time_to_response": {
+            "by_repo": {
+              "6": -3.307317073,
+              "7": -2.553470919,
+              "8": -4.042553191,
+              "9": -2.985603544
+            },
+            "mean_difference_left_minus_right": -3.222236182
+          },
+          "responded": {
+            "by_repo": {
+              "6": 4,
+              "7": 2,
+              "8": 1,
+              "9": 1
+            },
+            "mean_difference_left_minus_right": 2.0
+          },
+          "reviewer_load_hhi": {
+            "by_repo": {
+              "6": 0.000911862,
+              "7": -0.001612171,
+              "8": -0.000172862,
+              "9": 0.000920397
+            },
+            "mean_difference_left_minus_right": 1.1806e-05
+          },
+          "rework_mismatch_fraction": {
+            "by_repo": {
+              "6": -0.144715447,
+              "7": 0.063789869,
+              "8": -0.077705828,
+              "9": 0.005537098
+            },
+            "mean_difference_left_minus_right": -0.038273577
+          }
+        }
+      },
+      "policies": {
+        "expertise": {
+          "by_repo": {
+            "6": {
+              "censored": 0,
+              "long_waits": 3,
+              "max_reviewer_share": 0.270833333,
+              "mean_time_to_response": 3.583333333,
+              "prs": 48,
+              "responded": 48,
+              "reviewer_load_hhi": 0.250868056,
+              "reviewer_loads": {
+                "R0": 11,
+                "R1": 13,
+                "R2": 12,
+                "R3": 12
+              },
+              "rework_mismatch_fraction": 0.166666667
+            },
+            "7": {
+              "censored": 0,
+              "long_waits": 20,
+              "max_reviewer_share": 0.333333333,
+              "mean_time_to_response": 6.395833333,
+              "prs": 48,
+              "responded": 48,
+              "reviewer_load_hhi": 0.261284722,
+              "reviewer_loads": {
+                "R0": 12,
+                "R1": 16,
+                "R2": 9,
+                "R3": 11
+              },
+              "rework_mismatch_fraction": 0.166666667
+            },
+            "8": {
+              "censored": 0,
+              "long_waits": 10,
+              "max_reviewer_share": 0.270833333,
+              "mean_time_to_response": 4.875,
+              "prs": 48,
+              "responded": 48,
+              "reviewer_load_hhi": 0.250868056,
+              "reviewer_loads": {
+                "R0": 12,
+                "R1": 11,
+                "R2": 12,
+                "R3": 13
+              },
+              "rework_mismatch_fraction": 0.1875
+            },
+            "9": {
+              "censored": 0,
+              "long_waits": 12,
+              "max_reviewer_share": 0.270833333,
+              "mean_time_to_response": 4.9375,
+              "prs": 48,
+              "responded": 48,
+              "reviewer_load_hhi": 0.251736111,
+              "reviewer_loads": {
+                "R0": 11,
+                "R1": 13,
+                "R2": 13,
+                "R3": 11
+              },
+              "rework_mismatch_fraction": 0.145833333
+            }
+          },
+          "summary": {
+            "mean_censored": 0.0,
+            "mean_long_waits": 11.25,
+            "mean_max_reviewer_share": 0.286458333,
+            "mean_mean_time_to_response": 4.947916667,
+            "mean_responded": 48.0,
+            "mean_reviewer_load_hhi": 0.253689236,
+            "mean_rework_mismatch_fraction": 0.166666667,
+            "total_censored": 0,
+            "total_long_waits": 45,
+            "total_max_reviewer_share": 1.145833332,
+            "total_mean_time_to_response": 19.791666666,
+            "total_responded": 192,
+            "total_reviewer_load_hhi": 1.014756945,
+            "total_rework_mismatch_fraction": 0.666666667
+          }
+        },
+        "fifo": {
+          "by_repo": {
+            "6": {
+              "censored": 7,
+              "long_waits": 29,
+              "max_reviewer_share": 0.268292683,
+              "mean_time_to_response": 10.707317073,
+              "prs": 48,
+              "responded": 41,
+              "reviewer_load_hhi": 0.250446163,
+              "reviewer_loads": {
+                "R0": 11,
+                "R1": 10,
+                "R2": 10,
+                "R3": 10
+              },
+              "rework_mismatch_fraction": 0.87804878
+            },
+            "7": {
+              "censored": 9,
+              "long_waits": 22,
+              "max_reviewer_share": 0.307692308,
+              "mean_time_to_response": 8.846153846,
+              "prs": 48,
+              "responded": 39,
+              "reviewer_load_hhi": 0.25443787,
+              "reviewer_loads": {
+                "R0": 9,
+                "R1": 12,
+                "R2": 9,
+                "R3": 9
+              },
+              "rework_mismatch_fraction": 0.692307692
+            },
+            "8": {
+              "censored": 2,
+              "long_waits": 32,
+              "max_reviewer_share": 0.260869565,
+              "mean_time_to_response": 11.0,
+              "prs": 48,
+              "responded": 46,
+              "reviewer_load_hhi": 0.251417769,
+              "reviewer_loads": {
+                "R0": 12,
+                "R1": 10,
+                "R2": 12,
+                "R3": 12
+              },
+              "rework_mismatch_fraction": 0.652173913
+            },
+            "9": {
+              "censored": 6,
+              "long_waits": 32,
+              "max_reviewer_share": 0.261904762,
+              "mean_time_to_response": 10.380952381,
+              "prs": 48,
+              "responded": 42,
+              "reviewer_load_hhi": 0.250566893,
+              "reviewer_loads": {
+                "R0": 10,
+                "R1": 11,
+                "R2": 10,
+                "R3": 11
+              },
+              "rework_mismatch_fraction": 0.761904762
+            }
+          },
+          "summary": {
+            "mean_censored": 6.0,
+            "mean_long_waits": 28.75,
+            "mean_max_reviewer_share": 0.274689829,
+            "mean_mean_time_to_response": 10.233605825,
+            "mean_responded": 42.0,
+            "mean_reviewer_load_hhi": 0.251717174,
+            "mean_rework_mismatch_fraction": 0.746108787,
+            "total_censored": 24,
+            "total_long_waits": 115,
+            "total_max_reviewer_share": 1.098759318,
+            "total_mean_time_to_response": 40.9344233,
+            "total_responded": 168,
+            "total_reviewer_load_hhi": 1.006868695,
+            "total_rework_mismatch_fraction": 2.984435147
+          }
+        },
+        "spt": {
+          "by_repo": {
+            "6": {
+              "censored": 3,
+              "long_waits": 16,
+              "max_reviewer_share": 0.266666667,
+              "mean_time_to_response": 7.4,
+              "prs": 48,
+              "responded": 45,
+              "reviewer_load_hhi": 0.251358025,
+              "reviewer_loads": {
+                "R0": 12,
+                "R1": 11,
+                "R2": 12,
+                "R3": 10
+              },
+              "rework_mismatch_fraction": 0.733333333
+            },
+            "7": {
+              "censored": 7,
+              "long_waits": 12,
+              "max_reviewer_share": 0.292682927,
+              "mean_time_to_response": 6.292682927,
+              "prs": 48,
+              "responded": 41,
+              "reviewer_load_hhi": 0.252825699,
+              "reviewer_loads": {
+                "R0": 12,
+                "R1": 10,
+                "R2": 9,
+                "R3": 10
+              },
+              "rework_mismatch_fraction": 0.756097561
+            },
+            "8": {
+              "censored": 1,
+              "long_waits": 14,
+              "max_reviewer_share": 0.276595745,
+              "mean_time_to_response": 6.957446809,
+              "prs": 48,
+              "responded": 47,
+              "reviewer_load_hhi": 0.251244907,
+              "reviewer_loads": {
+                "R0": 13,
+                "R1": 11,
+                "R2": 12,
+                "R3": 11
+              },
+              "rework_mismatch_fraction": 0.574468085
+            },
+            "9": {
+              "censored": 5,
+              "long_waits": 14,
+              "max_reviewer_share": 0.279069767,
+              "mean_time_to_response": 7.395348837,
+              "prs": 48,
+              "responded": 43,
+              "reviewer_load_hhi": 0.25148729,
+              "reviewer_loads": {
+                "R0": 11,
+                "R1": 12,
+                "R2": 10,
+                "R3": 10
+              },
+              "rework_mismatch_fraction": 0.76744186
+            }
+          },
+          "summary": {
+            "mean_censored": 4.0,
+            "mean_long_waits": 14.0,
+            "mean_max_reviewer_share": 0.278753776,
+            "mean_mean_time_to_response": 7.011369643,
+            "mean_responded": 44.0,
+            "mean_reviewer_load_hhi": 0.25172898,
+            "mean_rework_mismatch_fraction": 0.70783521,
+            "total_censored": 16,
+            "total_long_waits": 56,
+            "total_max_reviewer_share": 1.115015106,
+            "total_mean_time_to_response": 28.045478573,
+            "total_responded": 176,
+            "total_reviewer_load_hhi": 1.006915921,
+            "total_rework_mismatch_fraction": 2.831340839
+          }
+        }
+      },
+      "schema": "maintenance-pilot-analysis/v1",
+      "unit_of_analysis": "held-out repository (4) with deterministic PR streams; descriptive paired policy replay"
+    },
+    "baseline-km.json": {
+      "absolute_survival_gap_by_day": {
+        "1": 0.010416666,
+        "14": 0.074652777,
+        "3": 0.006944444,
+        "30": 0.019781246,
+        "7": 0.086805555
+      },
+      "grid_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "held_out": {
+        "censored": 24,
+        "events": 168,
+        "km_survival": {
+          "1": 0.989583333,
+          "14": 0.505208333,
+          "3": 0.927083333,
+          "30": 0.203511218,
+          "7": 0.833333333
+        },
+        "observations": 192,
+        "repositories": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "mean_absolute_survival_gap": 0.039720138,
+      "train": {
+        "censored": 39,
+        "events": 249,
+        "km_survival": {
+          "1": 0.979166667,
+          "14": 0.430555556,
+          "3": 0.920138889,
+          "30": 0.183729972,
+          "7": 0.746527778
+        },
+        "observations": 288,
+        "repositories": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "observed-logs.json": [
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo0-pr00",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo0-pr01",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo0-pr02",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo0-pr03",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo0-pr04",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 1.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo0-pr05",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo0-pr06",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 1.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo0-pr07",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo0-pr08",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo0-pr09",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo0-pr10",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo0-pr11",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo0-pr12",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo0-pr13",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo0-pr14",
+        "repo_id": 0,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo0-pr15",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo0-pr16",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo0-pr17",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo0-pr18",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo0-pr19",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo0-pr20",
+        "repo_id": 0,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo0-pr21",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo0-pr22",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo0-pr23",
+        "repo_id": 0,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo0-pr24",
+        "repo_id": 0,
+        "required_skill": 2,
+        "size": 5,
+        "split": "train",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo0-pr25",
+        "repo_id": 0,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 13,
+        "event": 1,
+        "pr_id": "repo0-pr26",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 13,
+        "event": 1,
+        "pr_id": "repo0-pr27",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo0-pr28",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo0-pr29",
+        "repo_id": 0,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo0-pr30",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo0-pr31",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo0-pr32",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo0-pr33",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo0-pr34",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo0-pr35",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo0-pr36",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo0-pr37",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo0-pr38",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo0-pr39",
+        "repo_id": 0,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo0-pr40",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo0-pr41",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo0-pr42",
+        "repo_id": 0,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo0-pr43",
+        "repo_id": 0,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo0-pr44",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo0-pr45",
+        "repo_id": 0,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo0-pr46",
+        "repo_id": 0,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo0-pr47",
+        "repo_id": 0,
+        "required_skill": 2,
+        "size": 5,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo1-pr00",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo1-pr01",
+        "repo_id": 1,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo1-pr02",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo1-pr03",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 5,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo1-pr04",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 1.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo1-pr05",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo1-pr06",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo1-pr07",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo1-pr08",
+        "repo_id": 1,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo1-pr09",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo1-pr10",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo1-pr11",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo1-pr12",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo1-pr13",
+        "repo_id": 1,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo1-pr14",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo1-pr15",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo1-pr16",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo1-pr17",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo1-pr18",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 13,
+        "event": 1,
+        "pr_id": "repo1-pr19",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 15,
+        "event": 1,
+        "pr_id": "repo1-pr20",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo1-pr21",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo1-pr22",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo1-pr23",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo1-pr24",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo1-pr25",
+        "repo_id": 1,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo1-pr26",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo1-pr27",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo1-pr28",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo1-pr29",
+        "repo_id": 1,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo1-pr30",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo1-pr31",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo1-pr32",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo1-pr33",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo1-pr34",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo1-pr35",
+        "repo_id": 1,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo1-pr36",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo1-pr37",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 1,
+        "pr_id": "repo1-pr38",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 5,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 1,
+        "pr_id": "repo1-pr39",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 1,
+        "pr_id": "repo1-pr40",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo1-pr41",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 0,
+        "pr_id": "repo1-pr42",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo1-pr43",
+        "repo_id": 1,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo1-pr44",
+        "repo_id": 1,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo1-pr45",
+        "repo_id": 1,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo1-pr46",
+        "repo_id": 1,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo1-pr47",
+        "repo_id": 1,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo2-pr00",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo2-pr01",
+        "repo_id": 2,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo2-pr02",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo2-pr03",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo2-pr04",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo2-pr05",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 1.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo2-pr06",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo2-pr07",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo2-pr08",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo2-pr09",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo2-pr10",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo2-pr11",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo2-pr12",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo2-pr13",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo2-pr14",
+        "repo_id": 2,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo2-pr15",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo2-pr16",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo2-pr17",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo2-pr18",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo2-pr19",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo2-pr20",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo2-pr21",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo2-pr22",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo2-pr23",
+        "repo_id": 2,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo2-pr24",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo2-pr25",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 17,
+        "event": 1,
+        "pr_id": "repo2-pr26",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo2-pr27",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo2-pr28",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo2-pr29",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo2-pr30",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo2-pr31",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo2-pr32",
+        "repo_id": 2,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo2-pr33",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo2-pr34",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo2-pr35",
+        "repo_id": 2,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo2-pr36",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 1,
+        "pr_id": "repo2-pr37",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 1,
+        "pr_id": "repo2-pr38",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo2-pr39",
+        "repo_id": 2,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 0,
+        "pr_id": "repo2-pr40",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo2-pr41",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo2-pr42",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo2-pr43",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo2-pr44",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo2-pr45",
+        "repo_id": 2,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo2-pr46",
+        "repo_id": 2,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo2-pr47",
+        "repo_id": 2,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo3-pr00",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo3-pr01",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo3-pr02",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo3-pr03",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo3-pr04",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 1.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo3-pr05",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo3-pr06",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo3-pr07",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo3-pr08",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo3-pr09",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 5,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo3-pr10",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo3-pr11",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo3-pr12",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo3-pr13",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo3-pr14",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo3-pr15",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo3-pr16",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 5,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo3-pr17",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo3-pr18",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo3-pr19",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo3-pr20",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 13,
+        "event": 1,
+        "pr_id": "repo3-pr21",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo3-pr22",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 15,
+        "event": 1,
+        "pr_id": "repo3-pr23",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo3-pr24",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo3-pr25",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo3-pr26",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 17,
+        "event": 1,
+        "pr_id": "repo3-pr27",
+        "repo_id": 3,
+        "required_skill": 2,
+        "size": 5,
+        "split": "train",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo3-pr28",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo3-pr29",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo3-pr30",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo3-pr31",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo3-pr32",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo3-pr33",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo3-pr34",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo3-pr35",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo3-pr36",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo3-pr37",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo3-pr38",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo3-pr39",
+        "repo_id": 3,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo3-pr40",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo3-pr41",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 1,
+        "pr_id": "repo3-pr42",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 1,
+        "pr_id": "repo3-pr43",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 1,
+        "pr_id": "repo3-pr44",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo3-pr45",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo3-pr46",
+        "repo_id": 3,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo3-pr47",
+        "repo_id": 3,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo4-pr00",
+        "repo_id": 4,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo4-pr01",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo4-pr02",
+        "repo_id": 4,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo4-pr03",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo4-pr04",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo4-pr05",
+        "repo_id": 4,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo4-pr06",
+        "repo_id": 4,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo4-pr07",
+        "repo_id": 4,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo4-pr08",
+        "repo_id": 4,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo4-pr09",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo4-pr10",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo4-pr11",
+        "repo_id": 4,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo4-pr12",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo4-pr13",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo4-pr14",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo4-pr15",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo4-pr16",
+        "repo_id": 4,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo4-pr17",
+        "repo_id": 4,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 13,
+        "event": 1,
+        "pr_id": "repo4-pr18",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo4-pr19",
+        "repo_id": 4,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 15,
+        "event": 1,
+        "pr_id": "repo4-pr20",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo4-pr21",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo4-pr22",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 17,
+        "event": 1,
+        "pr_id": "repo4-pr23",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo4-pr24",
+        "repo_id": 4,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo4-pr25",
+        "repo_id": 4,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo4-pr26",
+        "repo_id": 4,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo4-pr27",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo4-pr28",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo4-pr29",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo4-pr30",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo4-pr31",
+        "repo_id": 4,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo4-pr32",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo4-pr33",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo4-pr34",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 5,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 1,
+        "pr_id": "repo4-pr35",
+        "repo_id": 4,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 1,
+        "pr_id": "repo4-pr36",
+        "repo_id": 4,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 1,
+        "pr_id": "repo4-pr37",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo4-pr38",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo4-pr39",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 5,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo4-pr40",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 0,
+        "pr_id": "repo4-pr41",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo4-pr42",
+        "repo_id": 4,
+        "required_skill": 1,
+        "size": 4,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo4-pr43",
+        "repo_id": 4,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo4-pr44",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo4-pr45",
+        "repo_id": 4,
+        "required_skill": 2,
+        "size": 5,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo4-pr46",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo4-pr47",
+        "repo_id": 4,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo5-pr00",
+        "repo_id": 5,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo5-pr01",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 4,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo5-pr02",
+        "repo_id": 5,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo5-pr03",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo5-pr04",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo5-pr05",
+        "repo_id": 5,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo5-pr06",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 1.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo5-pr07",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo5-pr08",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo5-pr09",
+        "repo_id": 5,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo5-pr10",
+        "repo_id": 5,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo5-pr11",
+        "repo_id": 5,
+        "required_skill": 1,
+        "size": 2,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo5-pr12",
+        "repo_id": 5,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo5-pr13",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo5-pr14",
+        "repo_id": 5,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo5-pr15",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo5-pr16",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo5-pr17",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo5-pr18",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo5-pr19",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo5-pr20",
+        "repo_id": 5,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo5-pr21",
+        "repo_id": 5,
+        "required_skill": 2,
+        "size": 3,
+        "split": "train",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo5-pr22",
+        "repo_id": 5,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo5-pr23",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 13,
+        "event": 1,
+        "pr_id": "repo5-pr24",
+        "repo_id": 5,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo5-pr25",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo5-pr26",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo5-pr27",
+        "repo_id": 5,
+        "required_skill": 2,
+        "size": 4,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo5-pr28",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo5-pr29",
+        "repo_id": 5,
+        "required_skill": 1,
+        "size": 3,
+        "split": "train",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo5-pr30",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo5-pr31",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 5,
+        "split": "train",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo5-pr32",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 1,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo5-pr33",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo5-pr34",
+        "repo_id": 5,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo5-pr35",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo5-pr36",
+        "repo_id": 5,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo5-pr37",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 4,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo5-pr38",
+        "repo_id": 5,
+        "required_skill": 1,
+        "size": 1,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo5-pr39",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 1,
+        "split": "train",
+        "time": 21.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 1,
+        "pr_id": "repo5-pr40",
+        "repo_id": 5,
+        "required_skill": 2,
+        "size": 1,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 0,
+        "pr_id": "repo5-pr41",
+        "repo_id": 5,
+        "required_skill": 1,
+        "size": 5,
+        "split": "train",
+        "time": 21.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 0,
+        "pr_id": "repo5-pr42",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 5,
+        "split": "train",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo5-pr43",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 3,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo5-pr44",
+        "repo_id": 5,
+        "required_skill": 0,
+        "size": 2,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo5-pr45",
+        "repo_id": 5,
+        "required_skill": 2,
+        "size": 2,
+        "split": "train",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo5-pr46",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 3,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo5-pr47",
+        "repo_id": 5,
+        "required_skill": 3,
+        "size": 2,
+        "split": "train",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo6-pr00",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo6-pr01",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo6-pr02",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo6-pr03",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 4,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo6-pr04",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo6-pr05",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 1,
+        "split": "held_out",
+        "time": 1.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo6-pr06",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo6-pr07",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo6-pr08",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 5,
+        "split": "held_out",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo6-pr09",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo6-pr10",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo6-pr11",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo6-pr12",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo6-pr13",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 5,
+        "split": "held_out",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo6-pr14",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 1,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo6-pr15",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo6-pr16",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 3,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo6-pr17",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo6-pr18",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 2,
+        "split": "held_out",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo6-pr19",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 3,
+        "split": "held_out",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo6-pr20",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 1,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo6-pr21",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo6-pr22",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo6-pr23",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 1,
+        "split": "held_out",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo6-pr24",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 5,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo6-pr25",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 2,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo6-pr26",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo6-pr27",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo6-pr28",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 1,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo6-pr29",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 1,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 15,
+        "event": 1,
+        "pr_id": "repo6-pr30",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo6-pr31",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 17,
+        "event": 1,
+        "pr_id": "repo6-pr32",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 1,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 17,
+        "event": 1,
+        "pr_id": "repo6-pr33",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 1,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo6-pr34",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo6-pr35",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo6-pr36",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 2,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo6-pr37",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo6-pr38",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 5,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo6-pr39",
+        "repo_id": 6,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 1,
+        "pr_id": "repo6-pr40",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 0,
+        "pr_id": "repo6-pr41",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo6-pr42",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo6-pr43",
+        "repo_id": 6,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo6-pr44",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo6-pr45",
+        "repo_id": 6,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo6-pr46",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo6-pr47",
+        "repo_id": 6,
+        "required_skill": 1,
+        "size": 2,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo7-pr00",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo7-pr01",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 2,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo7-pr02",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo7-pr03",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 1,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo7-pr04",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 2,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo7-pr05",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo7-pr06",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo7-pr07",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo7-pr08",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo7-pr09",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 2,
+        "split": "held_out",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo7-pr10",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 3,
+        "split": "held_out",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo7-pr11",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 3,
+        "split": "held_out",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo7-pr12",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo7-pr13",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo7-pr14",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 6.0
+      },
+      {
+        "arrival_day": 8,
+        "event": 1,
+        "pr_id": "repo7-pr15",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo7-pr16",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 2,
+        "split": "held_out",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo7-pr17",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 1,
+        "split": "held_out",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo7-pr18",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo7-pr19",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo7-pr20",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo7-pr21",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 13,
+        "event": 1,
+        "pr_id": "repo7-pr22",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo7-pr23",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo7-pr24",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo7-pr25",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo7-pr26",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 2,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 17,
+        "event": 1,
+        "pr_id": "repo7-pr27",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 5,
+        "split": "held_out",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 17,
+        "event": 1,
+        "pr_id": "repo7-pr28",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 2,
+        "split": "held_out",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo7-pr29",
+        "repo_id": 7,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo7-pr30",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo7-pr31",
+        "repo_id": 7,
+        "required_skill": 2,
+        "size": 3,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo7-pr32",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo7-pr33",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo7-pr34",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 1,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo7-pr35",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo7-pr36",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 1,
+        "pr_id": "repo7-pr37",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 1,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 1,
+        "pr_id": "repo7-pr38",
+        "repo_id": 7,
+        "required_skill": 0,
+        "size": 1,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo7-pr39",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 2,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 27,
+        "event": 0,
+        "pr_id": "repo7-pr40",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo7-pr41",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo7-pr42",
+        "repo_id": 7,
+        "required_skill": 2,
+        "size": 3,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo7-pr43",
+        "repo_id": 7,
+        "required_skill": 2,
+        "size": 5,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo7-pr44",
+        "repo_id": 7,
+        "required_skill": 2,
+        "size": 5,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo7-pr45",
+        "repo_id": 7,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo7-pr46",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo7-pr47",
+        "repo_id": 7,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo8-pr00",
+        "repo_id": 8,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo8-pr01",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 3,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo8-pr02",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo8-pr03",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 1,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo8-pr04",
+        "repo_id": 8,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo8-pr05",
+        "repo_id": 8,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo8-pr06",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo8-pr07",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 1,
+        "split": "held_out",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo8-pr08",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo8-pr09",
+        "repo_id": 8,
+        "required_skill": 1,
+        "size": 1,
+        "split": "held_out",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo8-pr10",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 5.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo8-pr11",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 3,
+        "split": "held_out",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo8-pr12",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo8-pr13",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo8-pr14",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo8-pr15",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 1,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo8-pr16",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo8-pr17",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo8-pr18",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo8-pr19",
+        "repo_id": 8,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo8-pr20",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo8-pr21",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 1,
+        "split": "held_out",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo8-pr22",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo8-pr23",
+        "repo_id": 8,
+        "required_skill": 1,
+        "size": 1,
+        "split": "held_out",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo8-pr24",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo8-pr25",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 5,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo8-pr26",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo8-pr27",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 1,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo8-pr28",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 13,
+        "event": 1,
+        "pr_id": "repo8-pr29",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 1,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 17,
+        "event": 1,
+        "pr_id": "repo8-pr30",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo8-pr31",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 3,
+        "split": "held_out",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo8-pr32",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 4,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo8-pr33",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo8-pr34",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo8-pr35",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 3,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 20,
+        "event": 1,
+        "pr_id": "repo8-pr36",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 2,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo8-pr37",
+        "repo_id": 8,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo8-pr38",
+        "repo_id": 8,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo8-pr39",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo8-pr40",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 4,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo8-pr41",
+        "repo_id": 8,
+        "required_skill": 1,
+        "size": 2,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo8-pr42",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 1,
+        "pr_id": "repo8-pr43",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 1,
+        "pr_id": "repo8-pr44",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 4,
+        "split": "held_out",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 1,
+        "pr_id": "repo8-pr45",
+        "repo_id": 8,
+        "required_skill": 2,
+        "size": 4,
+        "split": "held_out",
+        "time": 15.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo8-pr46",
+        "repo_id": 8,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 29,
+        "event": 0,
+        "pr_id": "repo8-pr47",
+        "repo_id": 8,
+        "required_skill": 1,
+        "size": 5,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 0,
+        "event": 1,
+        "pr_id": "repo9-pr00",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo9-pr01",
+        "repo_id": 9,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 1,
+        "event": 1,
+        "pr_id": "repo9-pr02",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 1,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 2,
+        "event": 1,
+        "pr_id": "repo9-pr03",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 2,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo9-pr04",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 0.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo9-pr05",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 4,
+        "split": "held_out",
+        "time": 1.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo9-pr06",
+        "repo_id": 9,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 2.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo9-pr07",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 3.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo9-pr08",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 4.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo9-pr09",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 7.0
+      },
+      {
+        "arrival_day": 3,
+        "event": 1,
+        "pr_id": "repo9-pr10",
+        "repo_id": 9,
+        "required_skill": 1,
+        "size": 2,
+        "split": "held_out",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 4,
+        "event": 1,
+        "pr_id": "repo9-pr11",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo9-pr12",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 8.0
+      },
+      {
+        "arrival_day": 5,
+        "event": 1,
+        "pr_id": "repo9-pr13",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 6,
+        "event": 1,
+        "pr_id": "repo9-pr14",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo9-pr15",
+        "repo_id": 9,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 9.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo9-pr16",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 2,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 7,
+        "event": 1,
+        "pr_id": "repo9-pr17",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 1,
+        "split": "held_out",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 9,
+        "event": 1,
+        "pr_id": "repo9-pr18",
+        "repo_id": 9,
+        "required_skill": 1,
+        "size": 2,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo9-pr19",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 10,
+        "event": 1,
+        "pr_id": "repo9-pr20",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 1,
+        "split": "held_out",
+        "time": 11.0
+      },
+      {
+        "arrival_day": 11,
+        "event": 1,
+        "pr_id": "repo9-pr21",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 3,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 12,
+        "event": 1,
+        "pr_id": "repo9-pr22",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 4,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 13,
+        "event": 1,
+        "pr_id": "repo9-pr23",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 5,
+        "split": "held_out",
+        "time": 10.0
+      },
+      {
+        "arrival_day": 13,
+        "event": 1,
+        "pr_id": "repo9-pr24",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 2,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 14,
+        "event": 1,
+        "pr_id": "repo9-pr25",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo9-pr26",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 1,
+        "split": "held_out",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 16,
+        "event": 1,
+        "pr_id": "repo9-pr27",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 12.0
+      },
+      {
+        "arrival_day": 17,
+        "event": 1,
+        "pr_id": "repo9-pr28",
+        "repo_id": 9,
+        "required_skill": 1,
+        "size": 2,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 17,
+        "event": 1,
+        "pr_id": "repo9-pr29",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 14.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo9-pr30",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 13.0
+      },
+      {
+        "arrival_day": 18,
+        "event": 1,
+        "pr_id": "repo9-pr31",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 1,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo9-pr32",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo9-pr33",
+        "repo_id": 9,
+        "required_skill": 1,
+        "size": 1,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 19,
+        "event": 1,
+        "pr_id": "repo9-pr34",
+        "repo_id": 9,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo9-pr35",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 4,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 21,
+        "event": 1,
+        "pr_id": "repo9-pr36",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 2,
+        "split": "held_out",
+        "time": 16.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo9-pr37",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 17.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo9-pr38",
+        "repo_id": 9,
+        "required_skill": 1,
+        "size": 4,
+        "split": "held_out",
+        "time": 18.0
+      },
+      {
+        "arrival_day": 22,
+        "event": 1,
+        "pr_id": "repo9-pr39",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 4,
+        "split": "held_out",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo9-pr40",
+        "repo_id": 9,
+        "required_skill": 2,
+        "size": 5,
+        "split": "held_out",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 1,
+        "pr_id": "repo9-pr41",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 23,
+        "event": 0,
+        "pr_id": "repo9-pr42",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 22.0
+      },
+      {
+        "arrival_day": 24,
+        "event": 0,
+        "pr_id": "repo9-pr43",
+        "repo_id": 9,
+        "required_skill": 1,
+        "size": 3,
+        "split": "held_out",
+        "time": 21.0
+      },
+      {
+        "arrival_day": 25,
+        "event": 0,
+        "pr_id": "repo9-pr44",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 4,
+        "split": "held_out",
+        "time": 20.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo9-pr45",
+        "repo_id": 9,
+        "required_skill": 0,
+        "size": 3,
+        "split": "held_out",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 26,
+        "event": 0,
+        "pr_id": "repo9-pr46",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 1,
+        "split": "held_out",
+        "time": 19.0
+      },
+      {
+        "arrival_day": 28,
+        "event": 0,
+        "pr_id": "repo9-pr47",
+        "repo_id": 9,
+        "required_skill": 3,
+        "size": 5,
+        "split": "held_out",
+        "time": 17.0
+      }
+    ],
+    "policy-results.json": [
+      {
+        "censored": 7,
+        "long_waits": 29,
+        "max_reviewer_share": 0.268292683,
+        "mean_time_to_response": 10.707317073,
+        "policy": "fifo",
+        "prs": 48,
+        "repo_id": 6,
+        "responded": 41,
+        "reviewer_load_hhi": 0.250446163,
+        "reviewer_loads": {
+          "R0": 11,
+          "R1": 10,
+          "R2": 10,
+          "R3": 10
+        },
+        "rework_mismatch_fraction": 0.87804878
+      },
+      {
+        "censored": 3,
+        "long_waits": 16,
+        "max_reviewer_share": 0.266666667,
+        "mean_time_to_response": 7.4,
+        "policy": "spt",
+        "prs": 48,
+        "repo_id": 6,
+        "responded": 45,
+        "reviewer_load_hhi": 0.251358025,
+        "reviewer_loads": {
+          "R0": 12,
+          "R1": 11,
+          "R2": 12,
+          "R3": 10
+        },
+        "rework_mismatch_fraction": 0.733333333
+      },
+      {
+        "censored": 0,
+        "long_waits": 3,
+        "max_reviewer_share": 0.270833333,
+        "mean_time_to_response": 3.583333333,
+        "policy": "expertise",
+        "prs": 48,
+        "repo_id": 6,
+        "responded": 48,
+        "reviewer_load_hhi": 0.250868056,
+        "reviewer_loads": {
+          "R0": 11,
+          "R1": 13,
+          "R2": 12,
+          "R3": 12
+        },
+        "rework_mismatch_fraction": 0.166666667
+      },
+      {
+        "censored": 9,
+        "long_waits": 22,
+        "max_reviewer_share": 0.307692308,
+        "mean_time_to_response": 8.846153846,
+        "policy": "fifo",
+        "prs": 48,
+        "repo_id": 7,
+        "responded": 39,
+        "reviewer_load_hhi": 0.25443787,
+        "reviewer_loads": {
+          "R0": 9,
+          "R1": 12,
+          "R2": 9,
+          "R3": 9
+        },
+        "rework_mismatch_fraction": 0.692307692
+      },
+      {
+        "censored": 7,
+        "long_waits": 12,
+        "max_reviewer_share": 0.292682927,
+        "mean_time_to_response": 6.292682927,
+        "policy": "spt",
+        "prs": 48,
+        "repo_id": 7,
+        "responded": 41,
+        "reviewer_load_hhi": 0.252825699,
+        "reviewer_loads": {
+          "R0": 12,
+          "R1": 10,
+          "R2": 9,
+          "R3": 10
+        },
+        "rework_mismatch_fraction": 0.756097561
+      },
+      {
+        "censored": 0,
+        "long_waits": 20,
+        "max_reviewer_share": 0.333333333,
+        "mean_time_to_response": 6.395833333,
+        "policy": "expertise",
+        "prs": 48,
+        "repo_id": 7,
+        "responded": 48,
+        "reviewer_load_hhi": 0.261284722,
+        "reviewer_loads": {
+          "R0": 12,
+          "R1": 16,
+          "R2": 9,
+          "R3": 11
+        },
+        "rework_mismatch_fraction": 0.166666667
+      },
+      {
+        "censored": 2,
+        "long_waits": 32,
+        "max_reviewer_share": 0.260869565,
+        "mean_time_to_response": 11.0,
+        "policy": "fifo",
+        "prs": 48,
+        "repo_id": 8,
+        "responded": 46,
+        "reviewer_load_hhi": 0.251417769,
+        "reviewer_loads": {
+          "R0": 12,
+          "R1": 10,
+          "R2": 12,
+          "R3": 12
+        },
+        "rework_mismatch_fraction": 0.652173913
+      },
+      {
+        "censored": 1,
+        "long_waits": 14,
+        "max_reviewer_share": 0.276595745,
+        "mean_time_to_response": 6.957446809,
+        "policy": "spt",
+        "prs": 48,
+        "repo_id": 8,
+        "responded": 47,
+        "reviewer_load_hhi": 0.251244907,
+        "reviewer_loads": {
+          "R0": 13,
+          "R1": 11,
+          "R2": 12,
+          "R3": 11
+        },
+        "rework_mismatch_fraction": 0.574468085
+      },
+      {
+        "censored": 0,
+        "long_waits": 10,
+        "max_reviewer_share": 0.270833333,
+        "mean_time_to_response": 4.875,
+        "policy": "expertise",
+        "prs": 48,
+        "repo_id": 8,
+        "responded": 48,
+        "reviewer_load_hhi": 0.250868056,
+        "reviewer_loads": {
+          "R0": 12,
+          "R1": 11,
+          "R2": 12,
+          "R3": 13
+        },
+        "rework_mismatch_fraction": 0.1875
+      },
+      {
+        "censored": 6,
+        "long_waits": 32,
+        "max_reviewer_share": 0.261904762,
+        "mean_time_to_response": 10.380952381,
+        "policy": "fifo",
+        "prs": 48,
+        "repo_id": 9,
+        "responded": 42,
+        "reviewer_load_hhi": 0.250566893,
+        "reviewer_loads": {
+          "R0": 10,
+          "R1": 11,
+          "R2": 10,
+          "R3": 11
+        },
+        "rework_mismatch_fraction": 0.761904762
+      },
+      {
+        "censored": 5,
+        "long_waits": 14,
+        "max_reviewer_share": 0.279069767,
+        "mean_time_to_response": 7.395348837,
+        "policy": "spt",
+        "prs": 48,
+        "repo_id": 9,
+        "responded": 43,
+        "reviewer_load_hhi": 0.25148729,
+        "reviewer_loads": {
+          "R0": 11,
+          "R1": 12,
+          "R2": 10,
+          "R3": 10
+        },
+        "rework_mismatch_fraction": 0.76744186
+      },
+      {
+        "censored": 0,
+        "long_waits": 12,
+        "max_reviewer_share": 0.270833333,
+        "mean_time_to_response": 4.9375,
+        "policy": "expertise",
+        "prs": 48,
+        "repo_id": 9,
+        "responded": 48,
+        "reviewer_load_hhi": 0.251736111,
+        "reviewer_loads": {
+          "R0": 11,
+          "R1": 13,
+          "R2": 13,
+          "R3": 11
+        },
+        "rework_mismatch_fraction": 0.145833333
+      }
+    ],
+    "protocol.json": {
+      "baseline": {
+        "grid_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ],
+        "method": "Kaplan-Meier product-limit survival on right-censored historical logs",
+        "note": "train KM on repositories 0..5; replay/evaluate KM on held-out repositories 6..9"
+      },
+      "date": "2026-12-22",
+      "generator": {
+        "arrival_window_days": 30,
+        "held_out_repositories": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "observation_horizon_days": 45,
+        "pr_size_range": [
+          1,
+          5
+        ],
+        "pull_requests_per_repo": 48,
+        "repositories": 10,
+        "required_skill_range": [
+          0,
+          3
+        ],
+        "reviewer_skills": {
+          "R0": 0,
+          "R1": 1,
+          "R2": 2,
+          "R3": 3
+        },
+        "reviewers": [
+          "R0",
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "seeds": {
+          "0": 14000,
+          "1": 14100,
+          "2": 14200,
+          "3": 14300,
+          "4": 14400,
+          "5": 14500,
+          "6": 14600,
+          "7": 14700,
+          "8": 14800,
+          "9": 14900
+        },
+        "train_repositories": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "limitations": [
+        "Synthetic PR streams and modeled reviewer capacity; GH Archive was not ingested.",
+        "Reviewer availability state and alternatives are supplied by the simulator, unlike real event logs; causal policy effects on real repositories remain deferred.",
+        "Anonymized synthetic queues only; no individual performance ranking is produced.",
+        "Four held-out repositories provide descriptive paired comparisons, not a population inference."
+      ],
+      "policies": {
+        "expertise": "idle reviewer first takes earliest-arriving waiting PR matching their skill; otherwise earliest-arriving",
+        "fifo": "idle reviewer takes earliest-arriving waiting PR",
+        "spt": "idle reviewer takes smallest task size, tie arrival, then PR id"
+      },
+      "release_boundary": "Local exploratory synthetic anonymized queue replay only. No remote writes, publication, merge or deposit. No causal effect claim about real repositories or reviewer ranking.",
+      "schema": "maintenance-pilot-protocol/v1",
+      "service_model": {
+        "censoring": "unassigned PRs are right-censored at horizon minus arrival day",
+        "load_concentration": "Herfindahl index of review counts across the four reviewers",
+        "long_wait_threshold_days": 7.0,
+        "matching_reviewer_service_days": "task size",
+        "mismatched_reviewer_service_days": "task size + 2",
+        "rework_proxy": "mismatched reviewer assignment"
+      },
+      "study": "Deferred Study 14: Open-source maintenance networks"
+    }
+  },
+  "evidence_files_sha256": {
+    "analysis.json": "a0480cf9fc36a4e4dc3291edaa0f913da1f8f24c3aa1db4b645086448aff2b97",
+    "baseline-km.json": "c3f9b246c5c7ddb65e601b4581727189dc845bf2b3045098b261ca52bae00bfa",
+    "observed-logs.json": "cc5a1a70093561dd608b34d665c9aad015ecafdf3aa98211721d3184e59b6fc4",
+    "policy-results.json": "269927d00793957b9adc3e1817fc2ea57f61b6825f396c22c2735eabb072c477",
+    "protocol.json": "b411f104e7dba9ecfabc40ce0f0310e89939c03de3fde8ae79f38b75570433fc"
+  },
+  "evidence_manifest_sha256": "d77ef8bc42477692c32393febdd1ac7bc85093bc813ca13ad3568d2005509b88",
+  "study": 14,
+  "title": "Open-source maintenance networks"
+}

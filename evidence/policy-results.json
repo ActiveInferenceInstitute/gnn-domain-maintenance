@@ -1,0 +1,218 @@
+[
+  {
+    "censored": 7,
+    "long_waits": 29,
+    "max_reviewer_share": 0.268292683,
+    "mean_time_to_response": 10.707317073,
+    "policy": "fifo",
+    "prs": 48,
+    "repo_id": 6,
+    "responded": 41,
+    "reviewer_load_hhi": 0.250446163,
+    "reviewer_loads": {
+      "R0": 11,
+      "R1": 10,
+      "R2": 10,
+      "R3": 10
+    },
+    "rework_mismatch_fraction": 0.87804878
+  },
+  {
+    "censored": 3,
+    "long_waits": 16,
+    "max_reviewer_share": 0.266666667,
+    "mean_time_to_response": 7.4,
+    "policy": "spt",
+    "prs": 48,
+    "repo_id": 6,
+    "responded": 45,
+    "reviewer_load_hhi": 0.251358025,
+    "reviewer_loads": {
+      "R0": 12,
+      "R1": 11,
+      "R2": 12,
+      "R3": 10
+    },
+    "rework_mismatch_fraction": 0.733333333
+  },
+  {
+    "censored": 0,
+    "long_waits": 3,
+    "max_reviewer_share": 0.270833333,
+    "mean_time_to_response": 3.583333333,
+    "policy": "expertise",
+    "prs": 48,
+    "repo_id": 6,
+    "responded": 48,
+    "reviewer_load_hhi": 0.250868056,
+    "reviewer_loads": {
+      "R0": 11,
+      "R1": 13,
+      "R2": 12,
+      "R3": 12
+    },
+    "rework_mismatch_fraction": 0.166666667
+  },
+  {
+    "censored": 9,
+    "long_waits": 22,
+    "max_reviewer_share": 0.307692308,
+    "mean_time_to_response": 8.846153846,
+    "policy": "fifo",
+    "prs": 48,
+    "repo_id": 7,
+    "responded": 39,
+    "reviewer_load_hhi": 0.25443787,
+    "reviewer_loads": {
+      "R0": 9,
+      "R1": 12,
+      "R2": 9,
+      "R3": 9
+    },
+    "rework_mismatch_fraction": 0.692307692
+  },
+  {
+    "censored": 7,
+    "long_waits": 12,
+    "max_reviewer_share": 0.292682927,
+    "mean_time_to_response": 6.292682927,
+    "policy": "spt",
+    "prs": 48,
+    "repo_id": 7,
+    "responded": 41,
+    "reviewer_load_hhi": 0.252825699,
+    "reviewer_loads": {
+      "R0": 12,
+      "R1": 10,
+      "R2": 9,
+      "R3": 10
+    },
+    "rework_mismatch_fraction": 0.756097561
+  },
+  {
+    "censored": 0,
+    "long_waits": 20,
+    "max_reviewer_share": 0.333333333,
+    "mean_time_to_response": 6.395833333,
+    "policy": "expertise",
+    "prs": 48,
+    "repo_id": 7,
+    "responded": 48,
+    "reviewer_load_hhi": 0.261284722,
+    "reviewer_loads": {
+      "R0": 12,
+      "R1": 16,
+      "R2": 9,
+      "R3": 11
+    },
+    "rework_mismatch_fraction": 0.166666667
+  },
+  {
+    "censored": 2,
+    "long_waits": 32,
+    "max_reviewer_share": 0.260869565,
+    "mean_time_to_response": 11.0,
+    "policy": "fifo",
+    "prs": 48,
+    "repo_id": 8,
+    "responded": 46,
+    "reviewer_load_hhi": 0.251417769,
+    "reviewer_loads": {
+      "R0": 12,
+      "R1": 10,
+      "R2": 12,
+      "R3": 12
+    },
+    "rework_mismatch_fraction": 0.652173913
+  },
+  {
+    "censored": 1,
+    "long_waits": 14,
+    "max_reviewer_share": 0.276595745,
+    "mean_time_to_response": 6.957446809,
+    "policy": "spt",
+    "prs": 48,
+    "repo_id": 8,
+    "responded": 47,
+    "reviewer_load_hhi": 0.251244907,
+    "reviewer_loads": {
+      "R0": 13,
+      "R1": 11,
+      "R2": 12,
+      "R3": 11
+    },
+    "rework_mismatch_fraction": 0.574468085
+  },
+  {
+    "censored": 0,
+    "long_waits": 10,
+    "max_reviewer_share": 0.270833333,
+    "mean_time_to_response": 4.875,
+    "policy": "expertise",
+    "prs": 48,
+    "repo_id": 8,
+    "responded": 48,
+    "reviewer_load_hhi": 0.250868056,
+    "reviewer_loads": {
+      "R0": 12,
+      "R1": 11,
+      "R2": 12,
+      "R3": 13
+    },
+    "rework_mismatch_fraction": 0.1875
+  },
+  {
+    "censored": 6,
+    "long_waits": 32,
+    "max_reviewer_share": 0.261904762,
+    "mean_time_to_response": 10.380952381,
+    "policy": "fifo",
+    "prs": 48,
+    "repo_id": 9,
+    "responded": 42,
+    "reviewer_load_hhi": 0.250566893,
+    "reviewer_loads": {
+      "R0": 10,
+      "R1": 11,
+      "R2": 10,
+      "R3": 11
+    },
+    "rework_mismatch_fraction": 0.761904762
+  },
+  {
+    "censored": 5,
+    "long_waits": 14,
+    "max_reviewer_share": 0.279069767,
+    "mean_time_to_response": 7.395348837,
+    "policy": "spt",
+    "prs": 48,
+    "repo_id": 9,
+    "responded": 43,
+    "reviewer_load_hhi": 0.25148729,
+    "reviewer_loads": {
+      "R0": 11,
+      "R1": 12,
+      "R2": 10,
+      "R3": 10
+    },
+    "rework_mismatch_fraction": 0.76744186
+  },
+  {
+    "censored": 0,
+    "long_waits": 12,
+    "max_reviewer_share": 0.270833333,
+    "mean_time_to_response": 4.9375,
+    "policy": "expertise",
+    "prs": 48,
+    "repo_id": 9,
+    "responded": 48,
+    "reviewer_load_hhi": 0.251736111,
+    "reviewer_loads": {
+      "R0": 11,
+      "R1": 13,
+      "R2": 13,
+      "R3": 11
+    },
+    "rework_mismatch_fraction": 0.145833333
+  }
+]
