@@ -1036,7 +1036,7 @@ essentially flat (~0.252–0.254).</li>
 <li><strong>Gate satisfied locally:</strong> disjoint repository split,
 censoring-aware baseline replay, matched PR streams and full
 accounting.</li>
-<li><strong>Deferred:</strong> GH Archive ingestion, real reviewer
+<li><strong>Out of scope:</strong> GH Archive ingestion, real reviewer
 availability/alternatives, real rework labels, individual rankings, and
 causal policy effects. No remote/public/archive action; prior receipts
 preserved.</li>
@@ -1049,8 +1049,8 @@ class="header-section-number">8</span> Results</h1>
 <p>Primary evidence is shown in fig. <a href="#fig:results">2</a>,
 secondary comparison in fig. <a href="#fig:sensitivity">3</a> and gate
 verification in fig. <a href="#fig:checks">4</a>.</p>
-<p>Local exploratory synthetic queue replay for Deferred Study 14. No
-remote write or public release occurred.</p>
+<p>Local exploratory synthetic queue replay for GNN Research Study 14.
+No remote write or public release occurred.</p>
 <h2 data-number="8.1" id="gate-checks-1"><span
 class="header-section-number">8.1</span> Gate checks</h2>
 <ul>
@@ -1167,7 +1167,7 @@ class="header-section-number">8.4</span> Interpretation boundary</h2>
 <p>Synthetic PR streams and anonymized modeled reviewer queues; GH
 Archive was not ingested. Reviewer availability and alternatives are
 modeled, unlike real event logs; causal effects on real repository
-queues remain deferred. The observed-log baseline uses Kaplan-Meier
+queues remain out of scope. The observed-log baseline uses Kaplan-Meier
 survival with right-censoring; routing comparisons are hypothetical
 replay simulations, not policy effects observed in the historical
 logs.</p>
@@ -1331,7 +1331,7 @@ files</td>
 </tbody>
 </table></div>
 <p>The historical pilot receipt is <code>verification.json</code>
-(schema <code>gnn-deferred-study-verification/v1</code>), with logs and
+(schema <code>gnn-research-study-verification/v1</code>), with logs and
 test inventory under <code>verification/</code>. The paper receipt is
 <code>paper/receipt.json</code>; tracked manuscript artifacts are
 <code>paper/gnn-domain-maintenance.pdf</code> and <code>.html</code>.

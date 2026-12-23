@@ -1,8 +1,8 @@
 {
-  "source_sha256": "41d5a2e92b226a52658fd16487b18c161830b2b8961b72695aa7d897409e9217",
+  "source_sha256": "51cb71a476a59c56eaaf307649086b494b7bfd36e4deaf7907519b2071d93e08",
   "formal_blocks": {},
   "numbered_equations": {},
-  "offline_sha256": "f7c523a3c1f4f20eaa1e3d01382267fd31d5782794ddff868e5b1aceec93d963",
+  "offline_sha256": "436a1ef73d6e250e51543fd6f164e1a825219f32ae951b42f3c79d1ecd551da3",
   "figures": 5,
   "pages": 12,
   "mathml": 0,
@@ -17,7 +17,7 @@
     "fig:sensitivity",
     "fig:checks"
   ],
-  "commit": "207f669167ce5df9da6b324ed3d7737205dd373c",
-  "pdf_sha256": "49f6e978f1dfd5860f51aa35e0a408000ab5f028f799f631d962bf4f42ba5ded",
-  "evidence_manifest_sha256": "d77ef8bc42477692c32393febdd1ac7bc85093bc813ca13ad3568d2005509b88"
+  "commit": "217e31a23866b03be8d5aff7669550874e0ed017",
+  "pdf_sha256": "d74debec0cf712eb15a210dc989d5af2d360a8dee2bdcd4a1ae2b2d5495d914a",
+  "evidence_manifest_sha256": "bbb7aa8731778077c7cc8cada028ead8866fb3dad0fda53092af14fa02d51a30"
 }
