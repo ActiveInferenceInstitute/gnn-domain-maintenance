@@ -1,12 +1,59 @@
 cff-version: 1.2.0
-title: "Open-source maintenance networks: which review prevents a queue from stalling?"
-message: "Preprint manuscript; unreleased, no DOI assigned."
-type: preprint
+message: "Cite the DOI below for the preprint. Cite the exact software version for computational reuse."
+title: "gnn-domain-maintenance — Open-source maintenance networks: which review prevents a queue from stalling?"
+type: software
 authors:
-  - family-names: Friedman
-    given-names: Daniel Ari
-    affiliation: Active Inference Institute
-    orcid: https://orcid.org/0000-0001-6232-9096
-version: "2026.12.23"
+  - name: Active Inference Institute
 license: Apache-2.0
+version: "2026.12.23"
+abstract: >-
+  Context. Open-source maintenance networks: which review prevents a queue from stalling? This study
+  addresses Which review prevents a queue from stalling? within the Active Inference Institute GNN
+  program, field: Software ecosystems. Approach. - 10 synthetic repositories (6 train / 4 held out),
+  48 pull requests each over a 30-day arrival window with a 45-day observation horizon. Four
+  anonymized reviewers cover four required skills; service time is task size for a matching reviewer
+  and task size + 2 for a mismatch. - Right-censored historical FIFO logs fit a Kaplan-Meier
+  survival baseline on training repositories and replay/evaluate it on held-out repositories. -
+  Routing policy replay on matched held-out PR streams: fifo, spt (shortest task first), expertise
+  (matching-skill first). Findings. - Repository-held-out split disjoint: 6 train / 4 held out; 480
+  historical observations, with 39/249 train censored and 24/168 held-out censored; all PRs
+  accounted per policy/repo; KM replay deterministic. - KM mean absolute survival gap at days
+  1/3/7/14/30 between train and held-out logs: 0.0397 (largest gap 0.0868 at day 7). - Held-out mean
+  policy results: FIFO 42 responded, 6 censored, 10.23 d response, 28.75 long waits, 0.746 mismatch;
+  SPT 44, 4, 7.01 d, 14.00, 0.708; expertise 48, 0, 4.95 d, 11.25, 0.167. Load HHI is ~0.252–0.254
+  for all policies, so no large concentration difference appears. - Full tables: evidence/report.md
+  (evidence/report.md), analysis.json (evidence/analysis.json). Scope. Synthetic PR streams and
+  anonymized modeled reviewer availability; GH Archive was not ingested. Routing comparisons are
+  hypothetical replays, not causal effects observed in real logs, and no individual reviewer ranking
+  is produced. See docs/review.md (docs/review.md). Outlook. The verified pilot and manuscript
+  provide a reproducible baseline for follow-up analyses under the stated gate and release boundary.
+  See design, results, sensitivity and checks.
 repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-maintenance
+date-released: "2026-12-23"
+keywords:
+  - "Generalized Notation Notation"
+  - "active inference"
+  - "reproducibility"
+  - "simulation studies"
+  - "software ecosystems"
+  - "paired simulation"
+  - "evidence registry"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25580017
+    description: "Version DOI for v2026.12.23"
+  - type: doi
+    value: 10.5281/zenodo.25580016
+    description: "Concept DOI for the preprint series"
+preferred-citation:
+  type: unpublished
+  title: "Open-source maintenance networks: which review prevents a queue from stalling?"
+  authors:
+    - family-names: Friedman
+      given-names: Daniel Ari
+      affiliation: Active Inference Institute
+      orcid: https://orcid.org/0000-0001-6232-9096
+  doi: 10.5281/zenodo.25580017
+  year: 2026
+  version: "2026.12.23"
+  url: https://doi.org/10.5281/zenodo.25580017
