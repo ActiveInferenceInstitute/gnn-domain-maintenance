@@ -1,10 +1,11 @@
 {
   "code_files": {
-    "maintenance_study/__init__.py": "d7b21660702605e0f2195c0ead80942e39f1d24f607f060830c1d086b071cf8c",
+    "maintenance_study/__init__.py": "da9c59172630bd29e98b80a96340609396680ec4849aaee2b1dde1fd16e66198",
     "maintenance_study/core.py": "55bdc7d0d75d323a1350428616883f7b7e146f75f72578d1db0fb4c046952927",
-    "maintenance_study/study.py": "792785c50dee6abccd951f5cb5297682c1a2b2615f79de87514ed68d3d5f07a3",
+    "maintenance_study/study.py": "7fe935e9d53cc0d98a67f0116f364644938e2016e6a2f8fa12222cbacae05c8f",
     "run.sh": "ef3e46552d9a3e9e94b3f01ddbd5dec230818aa7e43b4c54d023ccf10e97355a",
     "tests/test_core.py": "df82522f24a316020f108bc4821902b8ec114843e08099e918d0903938f74ad5",
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
     "tests/test_study.py": "ebaa3857ed979bbb355ed4a9083f10398acb0a4dee0676e3c154cc33a67c46db"
   },
   "created_by": "maintenance_study.study",
@@ -26,12 +27,12 @@
       "sha256": "269927d00793957b9adc3e1817fc2ea57f61b6825f396c22c2735eabb072c477"
     },
     "protocol.json": {
-      "bytes": 2536,
-      "sha256": "b411f104e7dba9ecfabc40ce0f0310e89939c03de3fde8ae79f38b75570433fc"
+      "bytes": 2544,
+      "sha256": "edf5015934c49047d0dcb6d248aad88421a7e1d0ab7110c2b2115cb822826ce6"
     },
     "report.md": {
-      "bytes": 1626,
-      "sha256": "ce3742a81d3f3b94233b1f01128cd7197e03eb45b8ecaa22cf645fd4431bf8a1"
+      "bytes": 1634,
+      "sha256": "519a55740292153e21979c6fb1bb19ea80e8c0412e5e376fe5067ff7c86ce246"
     }
   },
   "schema": "maintenance-manifest/v1"

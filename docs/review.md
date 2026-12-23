@@ -16,6 +16,6 @@
   Load concentration HHI is essentially flat (~0.252–0.254).
 - **Gate satisfied locally:** disjoint repository split, censoring-aware
   baseline replay, matched PR streams and full accounting.
-- **Deferred:** GH Archive ingestion, real reviewer availability/alternatives,
+- **Out of scope:** GH Archive ingestion, real reviewer availability/alternatives,
   real rework labels, individual rankings, and causal policy effects. No
   remote/public/archive action; prior receipts preserved.

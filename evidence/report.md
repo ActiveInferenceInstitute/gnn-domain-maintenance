@@ -1,6 +1,6 @@
 # Open-source maintenance networks pilot
 
-Local exploratory synthetic queue replay for Deferred Study 14. No remote write or public release occurred.
+Local exploratory synthetic queue replay for GNN Research Study 14. No remote write or public release occurred.
 
 ## Gate checks
 
@@ -30,4 +30,4 @@ Mean absolute survival gap across grid: **0.0397**.
 
 ## Interpretation boundary
 
-Synthetic PR streams and anonymized modeled reviewer queues; GH Archive was not ingested. Reviewer availability and alternatives are modeled, unlike real event logs; causal effects on real repository queues remain deferred. The observed-log baseline uses Kaplan-Meier survival with right-censoring; routing comparisons are hypothetical replay simulations, not policy effects observed in the historical logs.
+Synthetic PR streams and anonymized modeled reviewer queues; GH Archive was not ingested. Reviewer availability and alternatives are modeled, unlike real event logs; causal effects on real repository queues remain out of scope. The observed-log baseline uses Kaplan-Meier survival with right-censoring; routing comparisons are hypothetical replay simulations, not policy effects observed in the historical logs.

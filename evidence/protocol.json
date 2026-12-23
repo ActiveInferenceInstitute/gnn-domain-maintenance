@@ -65,7 +65,7 @@
   },
   "limitations": [
     "Synthetic PR streams and modeled reviewer capacity; GH Archive was not ingested.",
-    "Reviewer availability state and alternatives are supplied by the simulator, unlike real event logs; causal policy effects on real repositories remain deferred.",
+    "Reviewer availability state and alternatives are supplied by the simulator, unlike real event logs; causal policy effects on real repositories remain out of scope.",
     "Anonymized synthetic queues only; no individual performance ranking is produced.",
     "Four held-out repositories provide descriptive paired comparisons, not a population inference."
   ],
@@ -84,5 +84,5 @@
     "mismatched_reviewer_service_days": "task size + 2",
     "rework_proxy": "mismatched reviewer assignment"
   },
-  "study": "Deferred Study 14: Open-source maintenance networks"
+  "study": "GNN Research Study 14: Open-source maintenance networks"
 }
