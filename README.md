@@ -1,3 +1,37 @@
-# gnn-domain-maintenance
+# Open-source maintenance networks: which review prevents a queue from stalling?
 
-Publication repository for Open-source maintenance networks.
+**Status: unreleased research preprint; no DOI assigned.** Publication-ready manuscript for Open-source maintenance networks in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
+
+## Question
+
+Which review prevents a queue from stalling?
+
+## Findings
+
+- **Repository-held-out split disjoint:** 6 train / 4 held out; **480**
+  historical observations, with **39/249** train censored and **24/168**
+  held-out censored; all PRs accounted per policy/repo; KM replay deterministic.
+- KM mean absolute survival gap at days 1/3/7/14/30 between train and held-out
+  logs: **0.0397** (largest gap 0.0868 at day 7).
+- Held-out mean policy results: FIFO **42 responded, 6 censored, 10.23 d
+  response, 28.75 long waits, 0.746 mismatch**; SPT **44, 4, 7.01 d, 14.00,
+  0.708**; expertise **48, 0, 4.95 d, 11.25, 0.167**. Load HHI is ~0.252–0.254
+  for all policies, so no large concentration difference appears.
+- Full tables: evidence/report.md (`evidence/report.md`), analysis.json (`evidence/analysis.json`).
+
+## Reproduce
+
+```sh
+PYTHON=python3.15 sh run.sh check
+PYTHON=python3.14 sh run.sh check
+PYTHON=python3.15 sh run.sh evidence
+PYTHON=python3.15 sh run.sh paper   # requires TEMPLATE_ROOT pinned Template checkout
+```
+
+`sh run.sh check` runs the pilot tests plus publication checks. `sh run.sh evidence` verifies the committed evidence manifest and source hashes. The tracked artifacts are `paper/gnn-domain-maintenance.pdf`, `paper/gnn-domain-maintenance.html` and `paper/receipt.json`.
+
+## Scope and boundary
+
+Publish an anonymized queue replay. Group repeat notifications by underlying change and model incomplete event histories. Keep individuals out of rankings and distinguish observed latency from hypothetical routing improvements.
+
+See `docs/review.md` and `docs/claims.md` for limitations and claim provenance. Data and software provenance follow citation and FAIR-data practice.

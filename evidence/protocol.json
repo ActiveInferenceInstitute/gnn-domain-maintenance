@@ -1,0 +1,88 @@
+{
+  "baseline": {
+    "grid_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "method": "Kaplan-Meier product-limit survival on right-censored historical logs",
+    "note": "train KM on repositories 0..5; replay/evaluate KM on held-out repositories 6..9"
+  },
+  "date": "2026-12-22",
+  "generator": {
+    "arrival_window_days": 30,
+    "held_out_repositories": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "observation_horizon_days": 45,
+    "pr_size_range": [
+      1,
+      5
+    ],
+    "pull_requests_per_repo": 48,
+    "repositories": 10,
+    "required_skill_range": [
+      0,
+      3
+    ],
+    "reviewer_skills": {
+      "R0": 0,
+      "R1": 1,
+      "R2": 2,
+      "R3": 3
+    },
+    "reviewers": [
+      "R0",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "seeds": {
+      "0": 14000,
+      "1": 14100,
+      "2": 14200,
+      "3": 14300,
+      "4": 14400,
+      "5": 14500,
+      "6": 14600,
+      "7": 14700,
+      "8": 14800,
+      "9": 14900
+    },
+    "train_repositories": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "limitations": [
+    "Synthetic PR streams and modeled reviewer capacity; GH Archive was not ingested.",
+    "Reviewer availability state and alternatives are supplied by the simulator, unlike real event logs; causal policy effects on real repositories remain deferred.",
+    "Anonymized synthetic queues only; no individual performance ranking is produced.",
+    "Four held-out repositories provide descriptive paired comparisons, not a population inference."
+  ],
+  "policies": {
+    "expertise": "idle reviewer first takes earliest-arriving waiting PR matching their skill; otherwise earliest-arriving",
+    "fifo": "idle reviewer takes earliest-arriving waiting PR",
+    "spt": "idle reviewer takes smallest task size, tie arrival, then PR id"
+  },
+  "release_boundary": "Local exploratory synthetic anonymized queue replay only. No remote writes, publication, merge or deposit. No causal effect claim about real repositories or reviewer ranking.",
+  "schema": "maintenance-pilot-protocol/v1",
+  "service_model": {
+    "censoring": "unassigned PRs are right-censored at horizon minus arrival day",
+    "load_concentration": "Herfindahl index of review counts across the four reviewers",
+    "long_wait_threshold_days": 7.0,
+    "matching_reviewer_service_days": "task size",
+    "mismatched_reviewer_service_days": "task size + 2",
+    "rework_proxy": "mismatched reviewer assignment"
+  },
+  "study": "Deferred Study 14: Open-source maintenance networks"
+}

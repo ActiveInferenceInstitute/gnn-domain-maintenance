@@ -1,0 +1,38 @@
+{
+  "code_files": {
+    "maintenance_study/__init__.py": "d7b21660702605e0f2195c0ead80942e39f1d24f607f060830c1d086b071cf8c",
+    "maintenance_study/core.py": "55bdc7d0d75d323a1350428616883f7b7e146f75f72578d1db0fb4c046952927",
+    "maintenance_study/study.py": "792785c50dee6abccd951f5cb5297682c1a2b2615f79de87514ed68d3d5f07a3",
+    "run.sh": "ef3e46552d9a3e9e94b3f01ddbd5dec230818aa7e43b4c54d023ccf10e97355a",
+    "tests/test_core.py": "df82522f24a316020f108bc4821902b8ec114843e08099e918d0903938f74ad5",
+    "tests/test_study.py": "ebaa3857ed979bbb355ed4a9083f10398acb0a4dee0676e3c154cc33a67c46db"
+  },
+  "created_by": "maintenance_study.study",
+  "evidence_files": {
+    "analysis.json": {
+      "bytes": 12874,
+      "sha256": "a0480cf9fc36a4e4dc3291edaa0f913da1f8f24c3aa1db4b645086448aff2b97"
+    },
+    "baseline-km.json": {
+      "bytes": 867,
+      "sha256": "c3f9b246c5c7ddb65e601b4581727189dc845bf2b3045098b261ca52bae00bfa"
+    },
+    "observed-logs.json": {
+      "bytes": 82773,
+      "sha256": "cc5a1a70093561dd608b34d665c9aad015ecafdf3aa98211721d3184e59b6fc4"
+    },
+    "policy-results.json": {
+      "bytes": 4576,
+      "sha256": "269927d00793957b9adc3e1817fc2ea57f61b6825f396c22c2735eabb072c477"
+    },
+    "protocol.json": {
+      "bytes": 2536,
+      "sha256": "b411f104e7dba9ecfabc40ce0f0310e89939c03de3fde8ae79f38b75570433fc"
+    },
+    "report.md": {
+      "bytes": 1626,
+      "sha256": "ce3742a81d3f3b94233b1f01128cd7197e03eb45b8ecaa22cf645fd4431bf8a1"
+    }
+  },
+  "schema": "maintenance-manifest/v1"
+}

@@ -1,0 +1,12 @@
+test_expertise_reduces_mismatch_and_spt_reduces_long_waits (test_core.MaintenanceCoreTests.test_expertise_reduces_mismatch_and_spt_reduces_long_waits) ... ok
+test_kaplan_meier_handles_censoring_and_is_reproducible (test_core.MaintenanceCoreTests.test_kaplan_meier_handles_censoring_and_is_reproducible) ... ok
+test_observed_logs_have_events_and_censoring (test_core.MaintenanceCoreTests.test_observed_logs_have_events_and_censoring) ... ok
+test_policies_account_for_every_pr (test_core.MaintenanceCoreTests.test_policies_account_for_every_pr) ... ok
+test_streams_deterministic_and_split_disjoint (test_core.MaintenanceCoreTests.test_streams_deterministic_and_split_disjoint) ... ok
+test_generate_and_verify_evidence (test_study.MaintenanceStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_defines_split_and_policies (test_study.MaintenanceStudyTests.test_protocol_defines_split_and_policies) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.017s
+
+OK
