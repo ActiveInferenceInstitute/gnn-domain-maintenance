@@ -5643,7 +5643,7 @@
       },
       "limitations": [
         "Synthetic PR streams and modeled reviewer capacity; GH Archive was not ingested.",
-        "Reviewer availability state and alternatives are supplied by the simulator, unlike real event logs; causal policy effects on real repositories remain deferred.",
+        "Reviewer availability state and alternatives are supplied by the simulator, unlike real event logs; causal policy effects on real repositories remain out of scope.",
         "Anonymized synthetic queues only; no individual performance ranking is produced.",
         "Four held-out repositories provide descriptive paired comparisons, not a population inference."
       ],
@@ -5662,7 +5662,7 @@
         "mismatched_reviewer_service_days": "task size + 2",
         "rework_proxy": "mismatched reviewer assignment"
       },
-      "study": "Deferred Study 14: Open-source maintenance networks"
+      "study": "GNN Research Study 14: Open-source maintenance networks"
     }
   },
   "evidence_files_sha256": {
@@ -5670,9 +5670,9 @@
     "baseline-km.json": "c3f9b246c5c7ddb65e601b4581727189dc845bf2b3045098b261ca52bae00bfa",
     "observed-logs.json": "cc5a1a70093561dd608b34d665c9aad015ecafdf3aa98211721d3184e59b6fc4",
     "policy-results.json": "269927d00793957b9adc3e1817fc2ea57f61b6825f396c22c2735eabb072c477",
-    "protocol.json": "b411f104e7dba9ecfabc40ce0f0310e89939c03de3fde8ae79f38b75570433fc"
+    "protocol.json": "edf5015934c49047d0dcb6d248aad88421a7e1d0ab7110c2b2115cb822826ce6"
   },
-  "evidence_manifest_sha256": "d77ef8bc42477692c32393febdd1ac7bc85093bc813ca13ad3568d2005509b88",
+  "evidence_manifest_sha256": "bbb7aa8731778077c7cc8cada028ead8866fb3dad0fda53092af14fa02d51a30",
   "study": 14,
   "title": "Open-source maintenance networks"
 }

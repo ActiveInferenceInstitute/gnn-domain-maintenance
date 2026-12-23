@@ -735,7 +735,7 @@ mjx-container[display="true"] {
 <header id="title-block-header">
 <h1 class="title">Open-source maintenance networks: which review
 prevents a queue from stalling?</h1>
-<div class="author" style="font:1rem/1.4 system-ui;text-align:center;margin:.65rem auto"><strong>Daniel Ari Friedman</strong> · Active Inference Institute<br><a href="mailto:daniel@activeinference.institute">daniel@activeinference.institute</a><br><a href="https://orcid.org/0000-0001-6232-9096">ORCID 0000-0001-6232-9096</a> · Unreleased research preprint - no DOI assigned</div><p class="series" style="text-align:center">RESEARCH PREPRINT &nbsp; / &nbsp; OFFLINE EDITION</p>
+<div class="author" style="font:1rem/1.4 system-ui;text-align:center;margin:.65rem auto"><strong>Daniel Ari Friedman</strong> · Active Inference Institute<br><a href="mailto:daniel@activeinference.institute">daniel@activeinference.institute</a><br><a href="https://orcid.org/0000-0001-6232-9096">ORCID 0000-0001-6232-9096</a> · 10.5281/zenodo.25580017</div><p class="series" style="text-align:center">RESEARCH PREPRINT &nbsp; / &nbsp; OFFLINE EDITION</p>
 </header>
 
 <main id="main-content" tabindex="-1">
@@ -1036,7 +1036,7 @@ essentially flat (~0.252–0.254).</li>
 <li><strong>Gate satisfied locally:</strong> disjoint repository split,
 censoring-aware baseline replay, matched PR streams and full
 accounting.</li>
-<li><strong>Deferred:</strong> GH Archive ingestion, real reviewer
+<li><strong>Out of scope:</strong> GH Archive ingestion, real reviewer
 availability/alternatives, real rework labels, individual rankings, and
 causal policy effects. No remote/public/archive action; prior receipts
 preserved.</li>
@@ -1049,8 +1049,8 @@ class="header-section-number">8</span> Results</h1>
 <p>Primary evidence is shown in fig. <a href="#fig:results">2</a>,
 secondary comparison in fig. <a href="#fig:sensitivity">3</a> and gate
 verification in fig. <a href="#fig:checks">4</a>.</p>
-<p>Local exploratory synthetic queue replay for Deferred Study 14. No
-remote write or public release occurred.</p>
+<p>Local exploratory synthetic queue replay for GNN Research Study 14.
+No remote write or public release occurred.</p>
 <h2 data-number="8.1" id="gate-checks-1"><span
 class="header-section-number">8.1</span> Gate checks</h2>
 <ul>
@@ -1167,7 +1167,7 @@ class="header-section-number">8.4</span> Interpretation boundary</h2>
 <p>Synthetic PR streams and anonymized modeled reviewer queues; GH
 Archive was not ingested. Reviewer availability and alternatives are
 modeled, unlike real event logs; causal effects on real repository
-queues remain deferred. The observed-log baseline uses Kaplan-Meier
+queues remain out of scope. The observed-log baseline uses Kaplan-Meier
 survival with right-censoring; routing comparisons are hypothetical
 replay simulations, not policy effects observed in the historical
 logs.</p>
@@ -1331,7 +1331,7 @@ files</td>
 </tbody>
 </table></div>
 <p>The historical pilot receipt is <code>verification.json</code>
-(schema <code>gnn-deferred-study-verification/v1</code>), with logs and
+(schema <code>gnn-research-study-verification/v1</code>), with logs and
 test inventory under <code>verification/</code>. The paper receipt is
 <code>paper/receipt.json</code>; tracked manuscript artifacts are
 <code>paper/gnn-domain-maintenance.pdf</code> and <code>.html</code>.
@@ -1346,10 +1346,15 @@ href="#ref-smith2016software" role="doc-biblioref">Smith et al.
 class="nocase">Wilkinson et al.</span> 2016</a>; <a
 href="#ref-morris2019simulation" role="doc-biblioref">Morris et al.
 2019</a>)</span>.</p>
-<p>This is an unreleased research preprint: no DOI is assigned, no
-release or deposit is claimed, and no peer review is implied. All
-findings remain bounded by the pilot protocol, limitations and release
-boundary in <code>docs/review.md</code>.</p>
+<p>This is a public research preprint: the version DOI is <a
+href="https://doi.org/10.5281/zenodo.25580017">10.5281/zenodo.25580017</a>,
+the concept DOI is <a
+href="https://doi.org/10.5281/zenodo.25580016">10.5281/zenodo.25580016</a>,
+the source release is <a
+href="https://github.com/ActiveInferenceInstitute/gnn-domain-maintenance/releases/tag/v2026.12.23">v2026.12.23</a>,
+and no peer review is implied. All findings remain bounded by the pilot
+protocol, limitations and release boundary in
+<code>docs/review.md</code>.</p>
 
 </div>
 <div id="refs" class="references csl-bib-body hanging-indent"

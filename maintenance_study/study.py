@@ -47,7 +47,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "maintenance-pilot-protocol/v1",
-        "study": "Deferred Study 14: Open-source maintenance networks",
+        "study": "GNN Research Study 14: Open-source maintenance networks",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic anonymized queue replay only. No remote writes, publication, merge or deposit. No causal effect claim about real repositories or reviewer ranking.",
         "generator": {
@@ -83,7 +83,7 @@ def collect_protocol() -> dict[str, Any]:
         },
         "limitations": [
             "Synthetic PR streams and modeled reviewer capacity; GH Archive was not ingested.",
-            "Reviewer availability state and alternatives are supplied by the simulator, unlike real event logs; causal policy effects on real repositories remain deferred.",
+            "Reviewer availability state and alternatives are supplied by the simulator, unlike real event logs; causal policy effects on real repositories remain out of scope.",
             "Anonymized synthetic queues only; no individual performance ranking is produced.",
             "Four held-out repositories provide descriptive paired comparisons, not a population inference.",
         ],
@@ -244,7 +244,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Open-source maintenance networks pilot",
         "",
-        "Local exploratory synthetic queue replay for Deferred Study 14. No remote write or public release occurred.",
+        "Local exploratory synthetic queue replay for GNN Research Study 14. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",
@@ -285,7 +285,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
             "",
             "## Interpretation boundary",
             "",
-            "Synthetic PR streams and anonymized modeled reviewer queues; GH Archive was not ingested. Reviewer availability and alternatives are modeled, unlike real event logs; causal effects on real repository queues remain deferred. The observed-log baseline uses Kaplan-Meier survival with right-censoring; routing comparisons are hypothetical replay simulations, not policy effects observed in the historical logs.",
+            "Synthetic PR streams and anonymized modeled reviewer queues; GH Archive was not ingested. Reviewer availability and alternatives are modeled, unlike real event logs; causal effects on real repository queues remain out of scope. The observed-log baseline uses Kaplan-Meier survival with right-censoring; routing comparisons are hypothetical replay simulations, not policy effects observed in the historical logs.",
             "",
         ]
     )
