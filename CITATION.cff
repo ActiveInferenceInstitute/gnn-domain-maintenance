@@ -45,6 +45,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25580016
     description: "Concept DOI for the preprint series"
+  - type: url
+    value: https://www.alphaxiv.org/abs/2612.open-source-maintenance-review-queues
+    description: alphaXiv AI Track discussion page
 preferred-citation:
   type: unpublished
   title: "Open-source maintenance networks: which review prevents a queue from stalling?"
