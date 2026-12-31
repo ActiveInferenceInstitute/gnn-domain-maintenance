@@ -7,11 +7,11 @@
     "analysis.json": {
       "baseline": {
         "absolute_survival_gap_by_day": {
-          "1": 0.010416666,
-          "14": 0.074652777,
-          "3": 0.006944444,
-          "30": 0.019781246,
-          "7": 0.086805555
+          "1": 0.005208334,
+          "14": 0.059027777,
+          "3": 0.008680556,
+          "30": 0.031604333,
+          "7": 0.071180555
         },
         "grid_days": [
           1,
@@ -24,11 +24,11 @@
           "censored": 24,
           "events": 168,
           "km_survival": {
-            "1": 0.989583333,
-            "14": 0.505208333,
-            "3": 0.927083333,
-            "30": 0.203511218,
-            "7": 0.833333333
+            "1": 0.880208333,
+            "14": 0.395833333,
+            "3": 0.817708333,
+            "30": 0.058584965,
+            "7": 0.723958333
           },
           "observations": 192,
           "repositories": [
@@ -38,16 +38,16 @@
             9
           ]
         },
-        "mean_absolute_survival_gap": 0.039720138,
+        "mean_absolute_survival_gap": 0.035140311,
         "train": {
           "censored": 39,
           "events": 249,
           "km_survival": {
-            "1": 0.979166667,
-            "14": 0.430555556,
-            "3": 0.920138889,
-            "30": 0.183729972,
-            "7": 0.746527778
+            "1": 0.885416667,
+            "14": 0.336805556,
+            "3": 0.826388889,
+            "30": 0.026980632,
+            "7": 0.652777778
           },
           "observations": 288,
           "repositories": [
@@ -503,11 +503,11 @@
     },
     "baseline-km.json": {
       "absolute_survival_gap_by_day": {
-        "1": 0.010416666,
-        "14": 0.074652777,
-        "3": 0.006944444,
-        "30": 0.019781246,
-        "7": 0.086805555
+        "1": 0.005208334,
+        "14": 0.059027777,
+        "3": 0.008680556,
+        "30": 0.031604333,
+        "7": 0.071180555
       },
       "grid_days": [
         1,
@@ -520,11 +520,11 @@
         "censored": 24,
         "events": 168,
         "km_survival": {
-          "1": 0.989583333,
-          "14": 0.505208333,
-          "3": 0.927083333,
-          "30": 0.203511218,
-          "7": 0.833333333
+          "1": 0.880208333,
+          "14": 0.395833333,
+          "3": 0.817708333,
+          "30": 0.058584965,
+          "7": 0.723958333
         },
         "observations": 192,
         "repositories": [
@@ -534,16 +534,16 @@
           9
         ]
       },
-      "mean_absolute_survival_gap": 0.039720138,
+      "mean_absolute_survival_gap": 0.035140311,
       "train": {
         "censored": 39,
         "events": 249,
         "km_survival": {
-          "1": 0.979166667,
-          "14": 0.430555556,
-          "3": 0.920138889,
-          "30": 0.183729972,
-          "7": 0.746527778
+          "1": 0.885416667,
+          "14": 0.336805556,
+          "3": 0.826388889,
+          "30": 0.026980632,
+          "7": 0.652777778
         },
         "observations": 288,
         "repositories": [
@@ -5586,7 +5586,7 @@
           30
         ],
         "method": "Kaplan-Meier product-limit survival on right-censored historical logs",
-        "note": "train KM on repositories 0..5; replay/evaluate KM on held-out repositories 6..9"
+        "note": "train KM on repositories 0..5; evaluate KM on held-out repositories 6..9. Same-day responses enter the product at time zero; censorings at the same time leave the risk set after events."
       },
       "date": "2026-12-22",
       "generator": {
@@ -5666,13 +5666,13 @@
     }
   },
   "evidence_files_sha256": {
-    "analysis.json": "a0480cf9fc36a4e4dc3291edaa0f913da1f8f24c3aa1db4b645086448aff2b97",
-    "baseline-km.json": "c3f9b246c5c7ddb65e601b4581727189dc845bf2b3045098b261ca52bae00bfa",
+    "analysis.json": "edc78995ec1aee5778958eae0eea4b3b58c495822c054d8b12dd60c2087d71b5",
+    "baseline-km.json": "a75c35ff5b0cbd233bfa81150a1ebd4e467052a933b01cb633c19b9e213084bf",
     "observed-logs.json": "cc5a1a70093561dd608b34d665c9aad015ecafdf3aa98211721d3184e59b6fc4",
     "policy-results.json": "269927d00793957b9adc3e1817fc2ea57f61b6825f396c22c2735eabb072c477",
-    "protocol.json": "edf5015934c49047d0dcb6d248aad88421a7e1d0ab7110c2b2115cb822826ce6"
+    "protocol.json": "0949af7e07623327a7314cf8dd3694f88256098195a057a21f4ed2ede413dca7"
   },
-  "evidence_manifest_sha256": "bbb7aa8731778077c7cc8cada028ead8866fb3dad0fda53092af14fa02d51a30",
+  "evidence_manifest_sha256": "ba94607416f5c709743311df82205c77b60e1755fcf6fc074b56aaa8f91ede9b",
   "study": 14,
   "title": "Open-source maintenance networks"
 }

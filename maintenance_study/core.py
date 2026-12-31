@@ -143,8 +143,8 @@ def run_policy(stream: list[PullRequest], policy: str) -> dict:
 
 
 def kaplan_meier(records: list[Observation], grid: tuple[int, ...] = KM_GRID) -> dict[str, float]:
-    """Product-limit survival estimates handling right-censored observations."""
-    times = sorted(set(record.time for record in records if record.time > 0))
+    """Product-limit estimates including day-zero events and right censoring."""
+    times = sorted({record.time for record in records})
     survival = 1.0
     at_risk = len(records)
     curve = []

@@ -20,7 +20,23 @@ PALETTE = ["#00655e", "#b84f1b", "#5d7079", "#3c8f89", "#8a5a9e", "#9a7b2f"]
 
 
 def load_spec():
-    return json.loads((ROOT / "scripts/figure_spec.json").read_text(encoding="utf-8"))
+    spec = json.loads((ROOT / "scripts/figure_spec.json").read_text(encoding="utf-8"))
+    analysis = json.loads((ROOT / "evidence/analysis.json").read_text(encoding="utf-8"))
+    baseline = analysis["baseline"]
+    spec["secondary"]["rows"] = [
+        [
+            f"Day {day}",
+            f"{baseline['train']['km_survival'][str(day)]:.4f}",
+            f"{baseline['held_out']['km_survival'][str(day)]:.4f}",
+            f"{baseline['absolute_survival_gap_by_day'][str(day)]:.4f}",
+        ]
+        for day in baseline["grid_days"]
+    ]
+    spec["gate_checks"] = [
+        (key, value) for key, value in analysis["gate_checks"].items()
+        if isinstance(value, bool)
+    ]
+    return spec
 
 
 def clean(ax):
@@ -81,7 +97,7 @@ def draw_table(ax, table, title):
     max_rows = 10 if len(cols) > 1 else 12
     rows = rows[:max_rows]
     cols = cols[:3]
-    labels = [label_for(r) for r in rows]
+    labels = [str(r[0]) if table.get("use_first_label") else label_for(r) for r in rows]
     x = list(range(len(rows)))
     width = 0.8 / max(1, len(cols))
     all_vals = []
@@ -160,15 +176,13 @@ def checks_figure(spec):
     fig, ax = plt.subplots(figsize=(12.0, 6.6), facecolor="white"); ax.axis("off")
     ax.text(0.0, 1.04, "Gate checks and evidence verification", transform=ax.transAxes,
             fontsize=18, weight="bold", color=INK)
-    lines = spec.get("gate_lines", [])[:7]
-    for i, line in enumerate(lines):
+    checks = spec["gate_checks"]
+    for i, (name, passed) in enumerate(checks):
         y = 0.86 - i * 0.115
-        ax.text(0.04, y, "PASS", transform=ax.transAxes, fontsize=9, color=TEAL, weight="bold")
-        ax.text(0.16, y, line[:140], transform=ax.transAxes, fontsize=9.5, color=INK)
+        status, color = ("PASS", TEAL) if passed else ("FAIL", ORANGE)
+        ax.text(0.04, y, status, transform=ax.transAxes, fontsize=9, color=color, weight="bold")
+        ax.text(0.16, y, name.replace("_", " "), transform=ax.transAxes, fontsize=9.5, color=INK)
         ax.plot([0.03, 0.96], [y - 0.045, y - 0.045], transform=ax.transAxes, color="#dde7e9", lw=0.8)
-    if not lines:
-        ax.text(0.04, 0.7, "Committed evidence and manifest verified; see evidence/report.md.", transform=ax.transAxes,
-                fontsize=11, color=INK)
     fig.tight_layout(); fig.savefig(FIG / "checks.png", dpi=150, facecolor="white"); plt.close(fig)
 
 
