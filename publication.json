@@ -8,7 +8,7 @@
   "category": "Software ecosystems",
   "components": {
     "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
-    "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
+    "scripts/illustrate.py": "6071ee68b8e0fc1778784d9b105d5aca4fcc58e118d69366bcbcc7836ec04d84",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "e69026ffa80fc3d089681f4b40bc85ecb0101f5acec742d6ecf5e70904b43d0d",
     "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"

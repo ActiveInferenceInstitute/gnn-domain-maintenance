@@ -7,6 +7,7 @@ import hashlib
 import json
 import statistics
 import tempfile
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -17,6 +18,8 @@ from .core import (
     KM_GRID,
     N_PRS,
     N_REPOS,
+    Observation,
+    PullRequest,
     POLICIES,
     REVIEWERS,
     SEEDS,
@@ -79,7 +82,7 @@ def collect_protocol() -> dict[str, Any]:
         "baseline": {
             "method": "Kaplan-Meier product-limit survival on right-censored historical logs",
             "grid_days": list(KM_GRID),
-            "note": "train KM on repositories 0..5; replay/evaluate KM on held-out repositories 6..9",
+            "note": "train KM on repositories 0..5; evaluate KM on held-out repositories 6..9. Same-day responses enter the product at time zero; censorings at the same time leave the risk set after events.",
         },
         "limitations": [
             "Synthetic PR streams and modeled reviewer capacity; GH Archive was not ingested.",
@@ -134,10 +137,12 @@ def run_all() -> dict[str, Any]:
         ),
     }
     policy_rows = []
+    policy_records = {}
     for repo in HELD_OUT_REPOS:
         stream = streams[repo]
         for policy in POLICIES:
             result = run_policy(stream, policy)
+            policy_records[repo, policy] = result["records"]
             policy_rows.append(
                 {
                     "repo_id": repo,
@@ -150,6 +155,67 @@ def run_all() -> dict[str, Any]:
         "observed_rows": observed_rows,
         "baseline": baseline,
         "policy_rows": policy_rows,
+        "policy_records": policy_records,
+    }
+
+
+def check_pilot(bundle: dict[str, Any]) -> dict[str, bool | int]:
+    baseline = bundle["baseline"]
+    rows = bundle["policy_rows"]
+    streams = bundle["streams"]
+    results = bundle["policy_records"]
+    expected_pairs = {(repo, policy) for repo in HELD_OUT_REPOS for policy in POLICIES}
+    complete_pairs = set(results) == expected_pairs and Counter(
+        (row["repo_id"], row["policy"]) for row in rows
+    ) == Counter(expected_pairs)
+
+    def stream_signature(records: list[Observation] | list[PullRequest]) -> Counter:
+        # Exclude policy-dependent event and time from the paired inputs.
+        return Counter(
+            (r.repo_id, r.pr_id, r.arrival_day, r.size, r.required_skill) for r in records
+        )
+
+    shared = complete_pairs and all(
+        stream_signature(records) == stream_signature(streams[repo])
+        for (repo, _policy), records in results.items()
+    )
+    accounted = complete_pairs and all(
+        row["responded"] + row["censored"] == row["prs"] == N_PRS
+        and row["responded"] == sum(r.event == 1 for r in results[row["repo_id"], row["policy"]])
+        and row["censored"] == sum(r.event == 0 for r in results[row["repo_id"], row["policy"]])
+        for row in rows
+    )
+    replay_records: dict[str, list[Observation]] = {"train": [], "held_out": []}
+    for row in reversed(bundle["observed_rows"]):
+        replay_records[row["split"]].append(
+            Observation(
+                row["repo_id"], row["pr_id"], row["arrival_day"], row["size"],
+                row["required_skill"], row["event"], row["time"],
+            )
+        )
+    replayed = all(
+        kaplan_meier(records) == baseline[split]["km_survival"]
+        and len(records) == baseline[split]["observations"]
+        and sum(r.event == 1 for r in records) == baseline[split]["events"]
+        and sum(r.event == 0 for r in records) == baseline[split]["censored"]
+        for split, records in replay_records.items()
+    )
+    required = {
+        "repository_split_disjoint": set(TRAIN_REPOS).isdisjoint(HELD_OUT_REPOS),
+        "censored_observations_present": all(baseline[s]["censored"] > 0 for s in replay_records),
+        "policy_streams_shared": shared,
+        "all_prs_accounted_per_policy_repo": accounted,
+        "km_replay_deterministic": replayed,
+    }
+    return {
+        **required,
+        "train_repositories": len(TRAIN_REPOS),
+        "held_out_repositories": len(HELD_OUT_REPOS),
+        "train_events": baseline["train"]["events"],
+        "train_censored": baseline["train"]["censored"],
+        "held_out_events": baseline["held_out"]["events"],
+        "held_out_censored": baseline["held_out"]["censored"],
+        "pilot_gate_satisfied": all(required.values()),
     }
 
 
@@ -212,22 +278,7 @@ def summarize(bundle: dict[str, Any]) -> dict[str, Any]:
             }
         pairs[f"{left}_minus_{right}"] = metric_diffs
 
-    gate = {
-        "repository_split_disjoint": set(TRAIN_REPOS).isdisjoint(HELD_OUT_REPOS),
-        "train_repositories": len(TRAIN_REPOS),
-        "held_out_repositories": len(HELD_OUT_REPOS),
-        "train_events": baseline["train"]["events"],
-        "train_censored": baseline["train"]["censored"],
-        "held_out_events": baseline["held_out"]["events"],
-        "held_out_censored": baseline["held_out"]["censored"],
-        "censored_observations_present": baseline["train"]["censored"] > 0 and baseline["held_out"]["censored"] > 0,
-        "policy_streams_shared": True,
-        "all_prs_accounted_per_policy_repo": all(
-            row["responded"] + row["censored"] == N_PRS for row in rows
-        ),
-        "km_replay_deterministic": True,
-        "pilot_gate_satisfied": True,
-    }
+    gate = check_pilot(bundle)
     return {
         "schema": "maintenance-pilot-analysis/v1",
         "unit_of_analysis": "held-out repository (4) with deterministic PR streams; descriptive paired policy replay",
@@ -244,13 +295,15 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Open-source maintenance networks pilot",
         "",
-        "Local exploratory synthetic queue replay for GNN Research Study 14. No remote write or public release occurred.",
+        "Exploratory replay of synthetic queues for GNN Research Study 14.",
         "",
         "## Gate checks",
         "",
         f"- Repository-held-out split disjoint: **{gate['repository_split_disjoint']}** ({gate['train_repositories']} train / {gate['held_out_repositories']} held out).",
         f"- Historical censored logs present: train **{gate['train_censored']}** censored of {gate['train_events'] + gate['train_censored']}; held out **{gate['held_out_censored']}** censored of {gate['held_out_events'] + gate['held_out_censored']}.",
         f"- All PRs accounted per policy/repo: **{gate['all_prs_accounted_per_policy_repo']}**; KM replay deterministic: **{gate['km_replay_deterministic']}**.",
+        f"- Policies replayed the same PR inputs: **{gate['policy_streams_shared']}**.",
+        f"- Pilot gate satisfied: **{gate['pilot_gate_satisfied']}**.",
         "",
         "## Censoring-aware Kaplan-Meier baseline",
         "",

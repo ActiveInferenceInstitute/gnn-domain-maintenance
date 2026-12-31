@@ -1,22 +1,22 @@
 {
   "code_files": {
     "maintenance_study/__init__.py": "da9c59172630bd29e98b80a96340609396680ec4849aaee2b1dde1fd16e66198",
-    "maintenance_study/core.py": "55bdc7d0d75d323a1350428616883f7b7e146f75f72578d1db0fb4c046952927",
-    "maintenance_study/study.py": "7fe935e9d53cc0d98a67f0116f364644938e2016e6a2f8fa12222cbacae05c8f",
+    "maintenance_study/core.py": "5f7f45055ca5fd104b0491e24866a7232b1926aa7b79cc5c3cdb3f683e71aa8a",
+    "maintenance_study/study.py": "561a11a513ec9b949feff0fd1e9bc73ef0bcaf1b916a74b5f62b8ce2a23f7677",
     "run.sh": "ef3e46552d9a3e9e94b3f01ddbd5dec230818aa7e43b4c54d023ccf10e97355a",
-    "tests/test_core.py": "df82522f24a316020f108bc4821902b8ec114843e08099e918d0903938f74ad5",
+    "tests/test_core.py": "e689502fe7ee0c8d7cedd5690229b600135b153ed14e2f29fd94efc30422047a",
     "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
-    "tests/test_study.py": "ebaa3857ed979bbb355ed4a9083f10398acb0a4dee0676e3c154cc33a67c46db"
+    "tests/test_study.py": "b9e1de80c261a3dc8dceea58c43bea57d364b35692559d0ece6c2c30caaffa94"
   },
   "created_by": "maintenance_study.study",
   "evidence_files": {
     "analysis.json": {
       "bytes": 12874,
-      "sha256": "a0480cf9fc36a4e4dc3291edaa0f913da1f8f24c3aa1db4b645086448aff2b97"
+      "sha256": "edc78995ec1aee5778958eae0eea4b3b58c495822c054d8b12dd60c2087d71b5"
     },
     "baseline-km.json": {
       "bytes": 867,
-      "sha256": "c3f9b246c5c7ddb65e601b4581727189dc845bf2b3045098b261ca52bae00bfa"
+      "sha256": "a75c35ff5b0cbd233bfa81150a1ebd4e467052a933b01cb633c19b9e213084bf"
     },
     "observed-logs.json": {
       "bytes": 82773,
@@ -27,12 +27,12 @@
       "sha256": "269927d00793957b9adc3e1817fc2ea57f61b6825f396c22c2735eabb072c477"
     },
     "protocol.json": {
-      "bytes": 2544,
-      "sha256": "edf5015934c49047d0dcb6d248aad88421a7e1d0ab7110c2b2115cb822826ce6"
+      "bytes": 2650,
+      "sha256": "0949af7e07623327a7314cf8dd3694f88256098195a057a21f4ed2ede413dca7"
     },
     "report.md": {
-      "bytes": 1634,
-      "sha256": "519a55740292153e21979c6fb1bb19ea80e8c0412e5e376fe5067ff7c86ce246"
+      "bytes": 1672,
+      "sha256": "5fa86e3a5585778bb5856f846a0d605e94ed9805d8b7d7956c0940dd02e503b3"
     }
   },
   "schema": "maintenance-manifest/v1"

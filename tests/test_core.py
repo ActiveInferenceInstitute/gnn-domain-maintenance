@@ -6,6 +6,7 @@ from maintenance_study.core import (
     KM_GRID,
     N_PRS,
     N_REPOS,
+    Observation,
     POLICIES,
     TRAIN_REPOS,
     all_streams,
@@ -72,6 +73,18 @@ class MaintenanceCoreTests(unittest.TestCase):
             self.assertLessEqual(value, 1.0)
         # Naive uncensored mean would differ from the survival product-limit.
         self.assertLess(first["30"], first["1"])
+
+    def test_kaplan_meier_processes_immediate_events_before_tied_censoring(self):
+        records = [
+            Observation(0, "immediate", 0, 1, 0, 1, 0.0),
+            Observation(0, "censored_at_zero", 0, 1, 0, 0, 0.0),
+            Observation(0, "responded_day_one", 0, 1, 0, 1, 1.0),
+            Observation(0, "censored_day_two", 0, 1, 0, 0, 2.0),
+        ]
+        # All four are at risk for the time-zero response. Two remain at day one.
+        self.assertEqual(
+            kaplan_meier(records, (0, 1, 2)), {"0": 0.75, "1": 0.375, "2": 0.375}
+        )
 
     def test_expertise_reduces_mismatch_and_spt_reduces_long_waits(self):
         fifo = run_policy(self.streams[6], "fifo")["metrics"]

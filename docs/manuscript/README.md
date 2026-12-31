@@ -1,12 +1,14 @@
 # Rendering the manuscript
 
-[Read the paper](../../paper/gnn-domain-maintenance.pdf) · [Project](../../README.md)
+[Read the archived paper](../../paper/gnn-domain-maintenance.pdf) · [Project](../../README.md)
 
 **Open-source maintenance networks: which review prevents a queue from stalling?**
 
 Daniel Ari Friedman · Active Inference Institute · ORCID 0000-0001-6232-9096 · daniel@activeinference.institute · Preprint DOI [10.5281/zenodo.25580017](https://doi.org/10.5281/zenodo.25580017).
 
 [Abstract](00_abstract.md) · [Introduction](01_introduction.md) · [Methods](02_methods.md) · [Results](03_results.md) · [Discussion](04_discussion.md) · [Reproducibility](05_reproducibility.md)
+
+The PDF and HTML under `paper/` preserve the original DOI release. The chapter files here use the corrected same-day response analysis.
 
 Build from a clean revision using the pinned Template checkout at Git tree `30248e8722ff73227b3c090829a57e913ef517f6`:
 

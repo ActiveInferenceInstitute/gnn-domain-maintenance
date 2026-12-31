@@ -2,25 +2,26 @@
 
 Primary evidence is shown in [@fig:results], secondary comparison in [@fig:sensitivity] and gate verification in [@fig:checks].
 
-Local exploratory synthetic queue replay for GNN Research Study 14. No remote write or public release occurred.
+Exploratory replay of synthetic queues for GNN Research Study 14.
 
 ## Gate checks
 
 - Repository-held-out split disjoint: **True** (6 train / 4 held out).
 - Historical censored logs present: train **39** censored of 288; held out **24** censored of 192.
-- All PRs accounted per policy/repo: **True**; KM replay deterministic: **True**.
+- All PRs accounted per policy/repo: **True**. KM replay deterministic: **True**.
+- Policies replayed the same PR inputs: **True**. Pilot gate satisfied: **True**.
 
 ## Censoring-aware Kaplan-Meier baseline
 
 | Grid day | Train KM survival | Held-out KM survival | Absolute gap |
 |---:|---:|---:|---:|
-| 1 | 0.9792 | 0.9896 | 0.0104 |
-| 3 | 0.9201 | 0.9271 | 0.0069 |
-| 7 | 0.7465 | 0.8333 | 0.0868 |
-| 14 | 0.4306 | 0.5052 | 0.0747 |
-| 30 | 0.1837 | 0.2035 | 0.0198 |
+| 1 | 0.8854 | 0.8802 | 0.0052 |
+| 3 | 0.8264 | 0.8177 | 0.0087 |
+| 7 | 0.6528 | 0.7240 | 0.0712 |
+| 14 | 0.3368 | 0.3958 | 0.0590 |
+| 30 | 0.0270 | 0.0586 | 0.0316 |
 
-Mean absolute survival gap across grid: **0.0397**.
+Mean absolute survival gap across grid: **0.0351**.
 
 ## Routing policy replay on held-out repositories (4 matched repos)
 

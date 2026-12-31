@@ -3,10 +3,10 @@
 ## What the evidence supports
 
 - **Repository-held-out split disjoint:** 6 train / 4 held out; **480**
-  historical observations, with **39/249** train censored and **24/168**
+  historical observations, with **39/288** train censored and **24/192**
   held-out censored; all PRs accounted per policy/repo; KM replay deterministic.
 - KM mean absolute survival gap at days 1/3/7/14/30 between train and held-out
-  logs: **0.0397** (largest gap 0.0868 at day 7).
+  logs: **0.0351** (largest gap 0.0712 at day 7).
 - Held-out mean policy results: FIFO **42 responded, 6 censored, 10.23 d
   response, 28.75 long waits, 0.746 mismatch**; SPT **44, 4, 7.01 d, 14.00,
   0.708**; expertise **48, 0, 4.95 d, 11.25, 0.167**. Load HHI is ~0.252–0.254
